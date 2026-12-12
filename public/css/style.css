@@ -180,7 +180,7 @@ html {
   transform: translateY(16px);
 }
 .hero-cta {
-  margin-top: 2.25rem;
+  margin-top: 0;
   display: inline-flex;
   width: fit-content;
   align-items: center;
@@ -391,9 +391,21 @@ html {
   height: 36px;
   background: rgba(201,161,90,0.35);
 }
-/* Dar telefonlarda logo ile menü düğmesi çakışmasın: mühür ve ayraç gizlenir */
+/* Telefonda mühür + logo + menü düğmesi tek satıra sığsın: öğeler küçültülür.
+   (Tailwind sınıflarını ezmek için #site-header özgüllüğü kullanılır.) */
 @media (max-width: 520px) {
-  .header-seal, .header-divider { display: none; }
+  #site-header > div { padding-left: 1rem; padding-right: 1rem; }
+  #site-header > div > div:first-child { gap: 0.6rem; }
+  #site-header > div > div:first-child > a { gap: 0.45rem; }
+  #site-header > div > div:first-child > a img { height: 34px; }
+  .header-wordmark { font-size: 16px; letter-spacing: 0.6px; }
+  .header-wordmark-sub { font-size: 7.5px; letter-spacing: 1.3px; }
+  .header-seal-number { font-size: 18px; }
+  .header-seal-label { font-size: 7px; letter-spacing: 1.2px; }
+  .header-divider { height: 28px; }
+}
+@media (max-width: 350px) {
+  .header-wordmark-sub { display: none; }
 }
 
 /* Scroll cue — label + bouncing arrow, bottom center */
@@ -1768,3 +1780,71 @@ a.press-card:hover { transform: translateY(-4px); box-shadow: 0 24px 40px -28px 
 .pa-other:hover { border-color: #C9A15A; transform: translateY(-2px); }
 .pa-other-tag { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: #A9803F; font-weight: 600; }
 .pa-other-title { font-family: 'Fraunces', serif; color: #14351F; font-size: 1.1rem; line-height: 1.35; }
+
+/* ==========================================================================
+   Mobil düzenlemeler (2026-12-13)
+   ========================================================================== */
+/* Buton boşluğu yalnızca hero slaytlarında; diğer yerlerde grup aralığı kullanılır */
+.hero-content .hero-cta { margin-top: 2.25rem; }
+
+/* İletişim şeridi: telefonda daha sıkı ritim, iki buton yan yana */
+.cta-actions { margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+@media (max-width: 640px) {
+  .cta-strip { padding: 2.5rem 1.25rem; }
+  .cta-strip-desc { margin-top: 0.9rem; font-size: 0.95rem; line-height: 1.65; }
+  .cta-actions { margin-top: 1.25rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+  .cta-actions .hero-cta { justify-content: center; width: 100%; padding: 0.8rem 0.75rem; font-size: 0.85rem; }
+  .contact-card { padding: 1.25rem; }
+  .contact-textarea { min-height: 120px; }
+  .file-drop-zone { padding: 1rem 0.75rem; }
+}
+
+/* Ofis: butonlar yan yana, harita daha kısa */
+@media (max-width: 640px) {
+  .office-ctas { margin-top: 1.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+  .office-ctas .hero-cta { justify-content: center; width: 100%; padding: 0.8rem 0.75rem; font-size: 0.85rem; }
+  .office-map { min-height: 300px; }
+}
+
+/* Uzmanlık kaydırıcısı: telefonda oklar kartın üstüne binmesin, sayaçla aynı satırda */
+@media (max-width: 640px) {
+  .svc-carousel .swiper-slide { width: 84vw; }
+  .svc-arrow { position: static; width: 44px; height: 44px; }
+  .svc-nav { gap: 1rem; margin-top: 1rem; }
+  .svc-count { min-width: 90px; }
+}
+
+/* Ekip: telefonda iki sütun */
+@media (max-width: 639px) {
+  .team-photo { margin-bottom: 0.7rem; border-radius: 0.75rem; }
+  .team-name { font-size: 1rem; }
+  .team-title { font-size: 0.78rem; }
+}
+
+/* Giriş istatistikleri: telefonda üç sütun yan yana */
+@media (max-width: 639px) {
+  .trust-number { font-size: 1.6rem; }
+  .trust-label { font-size: 0.62rem; letter-spacing: 0.08em; }
+}
+
+/* Bölüm başlıkları telefonda daha yakın */
+@media (max-width: 639px) {
+  .section-title { font-size: 1.85rem; }
+}
+
+/* Uzmanlık detay sayfaları: telefonda kartlar daha geniş metin alanı */
+@media (max-width: 639px) {
+  .sd-items { gap: 0.8rem; }
+  .sd-item { padding: 1.1rem 1.05rem; gap: 0.7rem; }
+  .sd-item-no { font-size: 1.1rem; }
+  .sd-about { gap: 2rem; }
+  .svc-vm { gap: 0.75rem; }
+  .svc-vm > div { padding: 0.9rem 1.1rem; }
+  .svc-sub { margin-top: 2rem; margin-bottom: 1rem; }
+  .svc-features, .svc-steps { gap: 0.8rem; }
+  .svc-feature { padding: 1.25rem 1.15rem; }
+  .sd-others { gap: 0.7rem; }
+  .pa-hero-inner { padding: 7rem 1.25rem 2.25rem; }
+  .pa-figure { margin-bottom: 1.75rem; }
+  .pa-back { margin-top: 2rem; }
+}

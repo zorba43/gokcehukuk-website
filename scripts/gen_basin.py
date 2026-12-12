@@ -140,7 +140,7 @@ for idx, it in enumerate(ITEMS):
 </section>
 
 <!-- ============ HABER METNİ ============ -->
-<section class="py-16 lg:py-20 px-6 lg:px-10 bg-cream">
+<section class="py-10 sm:py-14 lg:py-16 px-6 lg:px-10 bg-cream">
   <article class="press-article">
     <figure class="pa-figure"><img src="/{it["gorsel"]}" alt="{E(it["baslik"])}"></figure>
     <div class="pa-body">
@@ -151,7 +151,7 @@ for idx, it in enumerate(ITEMS):
 </section>
 
 <!-- ============ DİĞER HABERLER ============ -->
-<section class="py-16 px-6 lg:px-10 bg-white">
+<section class="py-10 sm:py-14 lg:py-16 px-6 lg:px-10 bg-white">
   <div class="max-w-4xl mx-auto">
     <p class="eyebrow">Basında Biz</p>
     <h2 class="section-title">Diğer haberler</h2>
