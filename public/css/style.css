@@ -665,26 +665,28 @@ html {
 .svc-carousel { position: relative; }
 .svc-carousel .swiper { padding: 8px 0 28px; overflow: visible; }
 .svc-carousel .swiper-slide {
-  width: clamp(290px, 34vw, 400px);
-  padding: 0 12px;
+  width: clamp(250px, 19vw, 300px);
+  padding: 0 10px;
   height: auto;
-  transform: scale(0.86);
+  transform: scale(0.8);
   opacity: 0.45;
   filter: saturate(0.6);
   transition: transform 0.7s cubic-bezier(.2,.7,.2,1), opacity 0.7s ease, filter 0.7s ease;
   cursor: pointer;
 }
+/* Ortadaki kartın hemen yanındakiler daha belirgin */
 .svc-carousel .swiper-slide-prev,
-.svc-carousel .swiper-slide-next { opacity: 0.7; }
+.svc-carousel .swiper-slide-next { transform: scale(0.9); opacity: 0.75; filter: saturate(0.8); }
 .svc-carousel .swiper-slide-active {
-  transform: none;
+  transform: scale(1.08);
   opacity: 1;
   filter: none;
   z-index: 2;
   cursor: default;
 }
 @media (max-width: 640px) {
-  .svc-carousel .swiper-slide { width: 82vw; padding: 0 6px; transform: scale(0.92); }
+  .svc-carousel .swiper-slide { width: 70vw; padding: 0 6px; transform: scale(0.9); }
+  .svc-carousel .swiper-slide-active { transform: none; }
 }
 /* Yan kartlar bölüm dışına taşabilir; yatay kaydırma çubuğu çıkmasın */
 #hizmetler { overflow: hidden; }
@@ -799,23 +801,36 @@ html {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 18px;
-  margin-top: 0.5rem;
+  margin-top: 1.25rem;
 }
+/* Geçiş okları: kartların iki yanında, büyük ve altın */
 .svc-arrow {
-  width: 46px;
-  height: 46px;
+  position: absolute;
+  top: 42%;
+  z-index: 5;
+  width: 60px;
+  height: 60px;
   border-radius: 50%;
   display: grid;
   place-items: center;
-  border: 1px solid rgba(245,244,240,0.3);
-  color: #F5F4F0;
-  transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  background: #C9A15A;
+  color: #0B2013;
+  border: 3px solid rgba(245,244,240,0.9);
+  box-shadow: 0 14px 34px -10px rgba(0,0,0,0.65);
+  transition: background 0.2s ease, transform 0.2s ease;
 }
-.svc-arrow svg { width: 20px; height: 20px; }
-.svc-arrow:hover { border-color: #C9A15A; color: #C9A15A; }
+.svc-prev { left: calc(50% - 50vw + 24px); }
+.svc-next { right: calc(50% - 50vw + 24px); }
+.svc-arrow svg { width: 26px; height: 26px; }
+.svc-arrow:hover { background: #DCBF8A; transform: scale(1.08); }
 .svc-arrow:active { transform: scale(0.95); }
-.svc-arrow.swiper-button-disabled { opacity: 0.3; pointer-events: none; }
+.svc-arrow:focus-visible { outline: 3px solid #DCBF8A; outline-offset: 3px; }
+@media (max-width: 640px) {
+  .svc-arrow { width: 40px; height: 40px; border-width: 2px; }
+  .svc-arrow svg { width: 18px; height: 18px; }
+  .svc-prev { left: 2px; }
+  .svc-next { right: 2px; }
+}
 .svc-count {
   display: flex;
   align-items: center;

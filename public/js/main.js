@@ -123,15 +123,29 @@ function initServiceCarousel() {
   if (!root || typeof Swiper === 'undefined') return;
 
   const el = root.querySelector('.swiper');
-  const slides = Array.from(el.querySelectorAll('.swiper-slide'));
+  const wrapper = el.querySelector('.swiper-wrapper');
+  const originals = Array.from(wrapper.children);
+  const total = originals.length;
   const current = root.querySelector('.svc-count b');
   const pad = (n) => String(n).padStart(2, '0');
-  root.querySelector('.svc-total').textContent = pad(slides.length);
+  root.querySelector('.svc-total').textContent = pad(total);
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Ortadaki kartın her iki yanında da kart görünsün diye listeyi bir kez
+  // çoğaltıp sonsuz döngü kuruyoruz (Swiper'ın döngüsü için yeterli kart).
+  originals.forEach((slide) => {
+    const copy = slide.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    copy.querySelectorAll('a').forEach((a) => a.setAttribute('tabindex', '-1'));
+    wrapper.appendChild(copy);
+  });
 
   const swiper = new Swiper(el, {
     slidesPerView: 'auto',
+    initialSlide: 0,
     centeredSlides: true,
+    loop: true,
+    slideToClickedSlide: true,
     speed: reduced ? 0 : 700,
     grabCursor: true,
     keyboard: { enabled: true, onlyInViewport: true },
@@ -140,18 +154,13 @@ function initServiceCarousel() {
     navigation: { prevEl: root.querySelector('.svc-prev'), nextEl: root.querySelector('.svc-next') },
     on: {
       slideChange(s) {
-        current.textContent = pad(s.activeIndex + 1);
+        current.textContent = pad((s.realIndex % total) + 1);
       }
     }
   });
-
-  // Yandaki karta tıklanınca o kart ortaya gelir
-  el.addEventListener('click', (e) => {
-    const slide = e.target.closest('.swiper-slide');
-    if (!slide) return;
-    const idx = slides.indexOf(slide);
-    if (idx !== swiper.activeIndex) swiper.slideTo(idx);
-  });
+  // İlk açılışta Kaza Davaları ortada olsun
+  swiper.slideToLoop(0, 0, false);
+  current.textContent = pad(1);
 }
 
 /* ---------- Basında Biz: data/basin.json'dan kayan slayt ---------- */
