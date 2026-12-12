@@ -1,49 +1,35 @@
 {
-  "_nasil_guncellenir": "Her haber için bir kayıt ekleyin. 'gorsel' alanına assets/basin/ klasörüne koyduğunuz dosyanın yolunu yazın (örn. assets/basin/haber1.jpg); boş bırakılırsa kategoriye göre süslü bir kapak gösterilir. 'link' doluysa kart habere bağlanır. 'ornek': true olan kayıtlar ÖRNEK etiketiyle gösterilir — gerçek haberleri eklerken bu kayıtları silin. Liste boşsa Basında Biz bölümü sitede görünmez.",
+  "_nasil_guncellenir": "Her haber için bir kayıt ekleyin. 'gorsel': assets/basin/ altındaki görselin yolu (boşsa süslü kapak). 'link': kartın gideceği adres (site içi haber sayfası /basin/<ad> veya dış bağlantı). 'tarih' boş bırakılabilir. Liste boşsa Basında Biz bölümü görünmez.",
   "haberler": [
     {
-      "baslik": "Trafik Kazalarında Araç Değer Kaybı ve Aktüerya Hesaplamaları Nasıl Yapılır?",
-      "kaynak": "Akdeniz Hukuk Gündemi",
-      "tarih": "Kasım 2026",
-      "kategori": "Basın Röportajı",
-      "ozet": "Av. Gökhan Gökçe ve Av. Fevzi Kurşunlu, yeni Yargıtay kararları ışığında sigorta tahkim süreçlerinde hak sahiplerinin dikkat etmesi gereken aktüeryal kriterleri değerlendirdi.",
-      "alinti": "Doğru aktüeryal raporlama, sigorta uyuşmazlıklarında gerçek zararın eksiksiz tahsil edilmesinin temelidir.",
-      "gorsel": "",
-      "link": "",
-      "ornek": true
+      "baslik": "Trafik Kazalarında Hukuki Haklar ve Motosiklet Sürücülerinin Tazminat Hakları",
+      "kaynak": "Hayat Motorcuya Güzel (YouTube)",
+      "tarih": "",
+      "kategori": "Röportaj · Video",
+      "ozet": "Motosiklet dünyasına yönelik yayın yapan İsmail Biçer'in programında, trafik kazaları ve motosiklet sürücülerinin hukuki hakları hakkında merak edilen soruları yanıtladık.",
+      "alinti": "",
+      "gorsel": "assets/basin/motosiklet-roportaj.jpg",
+      "link": "/basin/motosiklet-roportaj"
     },
     {
-      "baslik": "Antalya’da Kira Tespit ve Tahliye Davalarında Zorunlu Arabuluculuk Dönemi",
-      "kaynak": "Bölge Ekonomi & Hukuk TV",
-      "tarih": "Ekim 2026",
-      "kategori": "Televizyon Yayını",
-      "ozet": "Gayrimenkul hukuku uzmanlarımız, ticari ve konut kiralarında arabuluculuk sürecinin mülk sahipleri ve kiracılar açısından sağladığı hızlı çözüm avantajlarını anlattı.",
-      "alinti": "Hazırlıklı çıkılan arabuluculuk görüşmeleri, yıllar sürebilecek tahliye davalarını haftalar içinde çözüme kavuşturabiliyor.",
-      "gorsel": "",
-      "link": "",
-      "ornek": true
+      "baslik": "Motosikletli Kurye Camiasıyla Hukuki İş Birliğimiz Yeni Yılda da Devam Ediyor",
+      "kaynak": "Gökçe Hukuk Bürosu",
+      "tarih": "",
+      "kategori": "İş Birliği",
+      "ozet": "Antalya Motosikletli Kuryeler Derneği ve Akdeniz Motosikletli Kuryeler Federasyonu ile hukuki danışmanlık iş birliğimizin yeni yılda da devamı konusunda mutabakata vardık.",
+      "alinti": "",
+      "gorsel": "assets/basin/kurye-isbirligi.jpg",
+      "link": "/basin/kurye-isbirligi"
     },
     {
-      "baslik": "İş Kazalarında Kusur Analizi ve İşverenin Önleyici Hukuk Sorumluluğu",
-      "kaynak": "Antalya İş Dünyası Dergisi",
-      "tarih": "Eylül 2026",
-      "kategori": "Makale & Görüş",
-      "ozet": "Av. Meryem Gökçe, çalışma hayatında iş sağlığı ve güvenliği belgelerinin yargılamadaki ispat gücünü ve işçilik alacaklarının doğru hesaplanmasını kaleme aldı.",
-      "alinti": "Sözleşme ve iş güvenliği süreçlerinin baştan doğru kurgulanması hem çalışanı hem işletmeyi korur.",
-      "gorsel": "",
-      "link": "",
-      "ornek": true
-    },
-    {
-      "baslik": "Akdeniz Hukuk Sempozyumu: Kentsel Dönüşüm ve Taşınmaz Sözleşmeleri Paneli",
-      "kaynak": "Antalya Barosu Bülteni",
-      "tarih": "Ağustos 2026",
-      "kategori": "Panel & Etkinlik",
-      "ozet": "Gökçe Hukuk Danışmanlık ekibi, kat karşılığı inşaat sözleşmelerinde arsa sahiplerinin teminat hakları üzerine panel sunumu gerçekleştirdi.",
-      "alinti": "İnşaat sözleşmelerindeki net teslim takvimi ve teminat maddeleri, ileride doğacak tapu uyuşmazlıklarını önler.",
-      "gorsel": "",
-      "link": "",
-      "ornek": true
+      "baslik": "Gökçe Hukuk Bürosu'ndan Kamuoyuna ve Kurye Camiasına Açıklama",
+      "kaynak": "Gökçe Hukuk Bürosu",
+      "tarih": "",
+      "kategori": "Basın Açıklaması",
+      "ozet": "Saldırıya uğrayan motosikletli kurye Semih Sungur'a yönelik şiddeti kınıyor; adli ve hukuki süreci başından itibaren yakından takip ediyoruz.",
+      "alinti": "",
+      "gorsel": "assets/basin/kurye-aciklama.jpg",
+      "link": "/basin/kurye-aciklama"
     }
   ]
 }

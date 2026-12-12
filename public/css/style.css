@@ -1698,3 +1698,63 @@ a.press-card:hover { transform: translateY(-4px); box-shadow: 0 24px 40px -28px 
 @media (max-width: 1023px) { .office-map { min-height: 320px; } }
 .footer-directions { display: inline-block; margin-top: 0.35rem; color: #C9A15A; font-size: 0.8rem; transition: color .25s ease; }
 .footer-directions:hover { color: #DCBF8A; }
+
+/* ---------- Header sosyal medya ikonları ---------- */
+.header-social { display: flex; align-items: center; gap: 0.4rem; }
+.header-social-link {
+  width: 2.15rem; height: 2.15rem; border-radius: 999px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid rgba(201,161,90,0.55); color: #C9A15A;
+  transition: background .25s ease, color .25s ease, transform .25s ease;
+}
+.header-social-link:hover { background: #C9A15A; color: #0B2013; transform: translateY(-1px); }
+.header-social-link svg { width: 1rem; height: 1rem; }
+.mobile-social { display: flex; justify-content: center; gap: 0.75rem; margin-top: 1.25rem; }
+.mobile-social .header-social-link { width: 2.6rem; height: 2.6rem; }
+.mobile-social .header-social-link svg { width: 1.2rem; height: 1.2rem; }
+.social-icon svg { width: 1rem; height: 1rem; }
+
+/* ---------- Basında Biz: kart "Haberi oku" + haber sayfaları ---------- */
+.press-more { margin-top: auto; padding-top: 0.4rem; font-size: 0.85rem; font-weight: 600; color: #A9803F; }
+.press-card:hover .press-more { color: #14351F; }
+.pa-hero {
+  background:
+    radial-gradient(circle at 80% 10%, rgba(201,161,90,0.16), transparent 55%),
+    linear-gradient(160deg, #0B2013 0%, #14351F 100%);
+  color: #F5F4F0;
+}
+.pa-hero-inner { max-width: 56rem; margin: 0 auto; padding: 9rem 1.5rem 3.5rem; }
+.pa-title {
+  font-family: 'Fraunces', serif; font-weight: 500;
+  font-size: clamp(1.8rem, 3.6vw, 2.75rem); line-height: 1.2; margin-top: 0.75rem;
+}
+.pa-source { margin-top: 1rem; color: rgba(245,244,240,0.65); font-size: 0.95rem; }
+.press-article { max-width: 48rem; margin: 0 auto; }
+.pa-figure { margin: 0 0 2.5rem; border-radius: 1.25rem; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(11,32,19,0.45); border: 1px solid rgba(201,161,90,0.3); }
+.pa-figure img { display: block; width: 100%; height: auto; }
+.pa-body { color: #3F4742; font-size: 1.05rem; line-height: 1.9; }
+.pa-body p + p { margin-top: 1.1rem; }
+.pa-body h2 { font-family: 'Fraunces', serif; font-weight: 500; color: #14351F; font-size: 1.55rem; margin: 2.5rem 0 1rem; }
+.pa-body strong { color: #14351F; font-weight: 600; }
+.pa-body blockquote {
+  margin: 2rem 0 0; padding: 1.25rem 1.5rem; border-left: 3px solid #C9A15A;
+  background: rgba(201,161,90,0.1); border-radius: 0 0.75rem 0.75rem 0;
+  font-family: 'Fraunces', serif; font-style: italic; font-size: 1.2rem; color: #14351F;
+}
+.pa-list { margin-top: 1rem; display: grid; gap: 0.85rem; }
+.pa-list li { position: relative; padding-left: 1.5rem; }
+.pa-list li::before { content: ""; position: absolute; left: 0; top: 0.75em; width: 0.5rem; height: 0.5rem; border-radius: 999px; background: #C9A15A; }
+.pa-video { position: relative; aspect-ratio: 16 / 9; margin: 2rem 0 0.75rem; border-radius: 1rem; overflow: hidden; background: #0B2013; }
+.pa-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pa-video-link a, .pa-back a { color: #A9803F; font-weight: 600; font-size: 0.95rem; }
+.pa-video-link a:hover, .pa-back a:hover { color: #14351F; }
+.pa-back { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid rgba(20,53,31,0.1); }
+.pa-others { margin-top: 2rem; display: grid; gap: 1rem; }
+@media (min-width: 768px) { .pa-others { grid-template-columns: 1fr 1fr; } }
+.pa-other {
+  display: flex; flex-direction: column; gap: 0.5rem; padding: 1.25rem 1.4rem; border-radius: 1rem;
+  background: #F5F4F0; border: 1px solid rgba(20,53,31,0.08); transition: border-color .25s ease, transform .25s ease;
+}
+.pa-other:hover { border-color: #C9A15A; transform: translateY(-2px); }
+.pa-other-tag { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: #A9803F; font-weight: 600; }
+.pa-other-title { font-family: 'Fraunces', serif; color: #14351F; font-size: 1.1rem; line-height: 1.35; }

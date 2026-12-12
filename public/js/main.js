@@ -183,16 +183,18 @@ function initPressCarousel() {
           ? `<div class="press-cover" style="background-image:url('${esc(h.gorsel)}')"></div>`
           : `<div class="press-cover press-cover--art"><span>${esc(h.kategori)}</span></div>`;
         const tag = h.link ? 'a' : 'article';
-        const href = h.link ? ` href="${esc(h.link)}" target="_blank" rel="noopener noreferrer"` : '';
+        const external = /^https?:/i.test(h.link || '');
+        const href = h.link ? ` href="${esc(h.link)}"${external ? ' target="_blank" rel="noopener noreferrer"' : ''}` : '';
         return `<div class="swiper-slide">
           <${tag} class="press-card"${href}>
             ${cover}
             ${h.ornek ? '<span class="press-sample">Örnek</span>' : ''}
             <div class="press-body">
-              <p class="press-meta"><span>${esc(h.kategori)}</span>${esc(h.kaynak)} · ${esc(h.tarih)}</p>
+              <p class="press-meta"><span>${esc(h.kategori)}</span>${esc([h.kaynak, h.tarih].filter(Boolean).join(' · '))}</p>
               <h3 class="press-title">${esc(h.baslik)}</h3>
               <p class="press-summary">${esc(h.ozet)}</p>
               ${h.alinti ? `<blockquote class="press-quote">“${esc(h.alinti)}”</blockquote>` : ''}
+              ${h.link ? '<span class="press-more">Haberi oku →</span>' : ''}
             </div>
           </${tag}>
         </div>`;
