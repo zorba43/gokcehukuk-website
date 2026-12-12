@@ -24,6 +24,9 @@ const MAP_EMBED_SRC =
   "https://www.google.com/maps?q=" +
   encodeURIComponent(MAP_QUERY) +
   "&z=16&output=embed";
+const MAP_DIRECTIONS_HREF =
+  "https://www.google.com/maps/dir/?api=1&destination=" +
+  encodeURIComponent(MAP_QUERY);
 
 /* --------------------------------------------------------------------------- */
 /*  İkonlar — amber, ince stroke (PROJE-SPEC Bölüm 3: ikonlar --amber)         */
@@ -373,6 +376,17 @@ export default function Home() {
                 </dd>
               </div>
             </dl>
+            <a
+              href={MAP_DIRECTIONS_HREF}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-8 inline-flex items-center gap-2 rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-navy transition-opacity hover:opacity-90"
+            >
+              <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="m3 11 19-9-9 19-2-8-8-2z" />
+              </svg>
+              Yol Tarifi Al
+            </a>
           </div>
 
           {/* Harita — dark mod */}

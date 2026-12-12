@@ -1653,3 +1653,48 @@ a.press-card:hover { transform: translateY(-4px); box-shadow: 0 24px 40px -28px 
 }
 .sd-other-tag { font-family: 'Fraunces', serif; font-size: 1.05rem; line-height: 1.25; }
 .sd-other-go { font-size: 0.78rem; font-weight: 600; color: #DCBF8A; }
+
+/* ---------- Ofisimiz / koyu harita ---------- */
+.office-section {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(201,161,90,0.12), transparent 55%),
+    linear-gradient(160deg, #0B2013 0%, #14351F 100%);
+  color: #F5F4F0;
+}
+.office-card { display: flex; flex-direction: column; justify-content: center; }
+.office-list { margin-top: 2rem; display: grid; gap: 1.1rem; }
+.office-list li { display: flex; gap: 0.85rem; align-items: flex-start; color: rgba(245,244,240,0.78); line-height: 1.6; }
+.office-list a { color: rgba(245,244,240,0.78); transition: color .25s ease; }
+.office-list a:hover { color: #F5F4F0; }
+.office-icon {
+  flex: none; width: 2.25rem; height: 2.25rem; border-radius: 999px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid rgba(201,161,90,0.45); color: #C9A15A;
+}
+.office-icon svg { width: 1.05rem; height: 1.05rem; }
+.office-ctas { margin-top: 2.25rem; display: flex; flex-wrap: wrap; gap: 0.9rem; }
+.office-cta { display: inline-flex; align-items: center; gap: 0.55rem; }
+.office-cta svg { width: 1.05rem; height: 1.05rem; }
+.office-map {
+  position: relative; min-height: 380px; border-radius: 1.25rem; overflow: hidden;
+  border: 1px solid rgba(201,161,90,0.35);
+  box-shadow: 0 30px 60px -25px rgba(0,0,0,0.6);
+  background: #1b1f1c;
+}
+.office-map iframe {
+  position: absolute; inset: 0; width: 100%; height: 100%; border: 0;
+  filter: invert(0.92) hue-rotate(180deg) grayscale(0.3) brightness(0.92) contrast(0.95);
+}
+.office-map-badge {
+  position: absolute; right: 1rem; bottom: 1rem; z-index: 2;
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  padding: 0.6rem 1rem; border-radius: 999px;
+  background: #C9A15A; color: #0B2013; font-weight: 600; font-size: 0.875rem;
+  box-shadow: 0 10px 25px -8px rgba(0,0,0,0.6);
+  transition: background .25s ease, transform .25s ease;
+}
+.office-map-badge:hover { background: #DCBF8A; transform: translateY(-1px); }
+.office-map-badge svg { width: 1rem; height: 1rem; }
+@media (max-width: 1023px) { .office-map { min-height: 320px; } }
+.footer-directions { display: inline-block; margin-top: 0.35rem; color: #C9A15A; font-size: 0.8rem; transition: color .25s ease; }
+.footer-directions:hover { color: #DCBF8A; }
