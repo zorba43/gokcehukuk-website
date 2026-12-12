@@ -20,9 +20,17 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://gokcehukuklaw.com"),
   title: "Gökçe Hukuk Bürosu — Kaza Bildirimi",
   description:
     "Trafik kazası geçiren kuryeler için online kaza bildirim sistemi. Kazanızı bildirin, haklarınızı biz koruyalım.",
+  openGraph: {
+    siteName: "Gökçe Hukuk Danışmanlık",
+    locale: "tr_TR",
+    type: "website",
+    images: ["/assets/hero/traffic.jpg"],
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({

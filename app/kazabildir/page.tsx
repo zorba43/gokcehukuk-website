@@ -9,6 +9,16 @@ export const metadata: Metadata = {
   title: "Kazabildir — Gökçe Hukuk Danışmanlık",
   description:
     "Trafik kazası geçiren kuryeler için online kaza bildirim sistemi. Kazanızı bildirin, haklarınızı biz koruyalım.",
+  alternates: { canonical: "/kazabildir" },
+  openGraph: {
+    siteName: "Gökçe Hukuk Danışmanlık",
+    locale: "tr_TR",
+    type: "website",
+    url: "/kazabildir",
+    title: "Kazabildir — Gökçe Hukuk Danışmanlık",
+    description: "Trafik kazası geçiren kuryeler için online kaza bildirim sistemi. Kazanızı bildirin, haklarınızı biz koruyalım.",
+    images: ["/assets/hero/traffic.jpg"],
+  },
 };
 
 const PHONE_DISPLAY = "+90 (533) 427 55 73";

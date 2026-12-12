@@ -21,9 +21,9 @@ export default function SiteFooter() {
         </div>
 
         <div>
-          <h4 className="mb-4 font-sans text-xs font-semibold uppercase tracking-[0.2em] text-gold">
+          <h3 className="mb-4 font-sans text-xs font-semibold uppercase tracking-[0.2em] text-gold">
             Kurumsal
-          </h4>
+          </h3>
           <ul className="space-y-2 text-sm">
             <li><a href="/biz-kimiz" className="text-mist/70 transition-colors hover:text-gold">Biz Kimiz</a></li>
             <li><a href="/#hizmetler" className="text-mist/70 transition-colors hover:text-gold">Hizmet Alanlarımız</a></li>
@@ -32,9 +32,9 @@ export default function SiteFooter() {
         </div>
 
         <div className="md:col-span-2">
-          <h4 className="mb-4 font-sans text-xs font-semibold uppercase tracking-[0.2em] text-gold">
+          <h3 className="mb-4 font-sans text-xs font-semibold uppercase tracking-[0.2em] text-gold">
             İletişim
-          </h4>
+          </h3>
           <ul className="space-y-2 text-sm text-mist/70">
             <li>{ADRES}</li>
             <li><a href={PHONE_HREF} className="transition-colors hover:text-gold">{PHONE_DISPLAY}</a></li>

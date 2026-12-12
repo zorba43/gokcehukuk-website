@@ -169,6 +169,10 @@ function initPressCarousel() {
   const root = document.getElementById('press-carousel');
   if (!section || !root) return;
 
+  let userScrolled = false;
+  const markUserScroll = () => { userScrolled = true; };
+  ['wheel', 'touchmove', 'keydown'].forEach((evt) => window.addEventListener(evt, markUserScroll, { once: true, passive: true }));
+
   const esc = (v) => String(v == null ? '' : v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   fetch('data/basin.json', { cache: 'no-cache' })
@@ -201,7 +205,17 @@ function initPressCarousel() {
       }).join('');
       section.hidden = false;
 
-      if (typeof Swiper === 'undefined') return;
+      // Bölüm sonradan dolduğu için altındaki içerik aşağı kayar; başka sayfadan
+      // /#ekibimiz gibi bir bağlantıyla gelindiyse hedefe yeniden hizala.
+      const realignHash = () => {
+        const id = decodeURIComponent(location.hash.slice(1));
+        const target = id && document.getElementById(id);
+        if (!target || !(section.compareDocumentPosition(target) & Node.DOCUMENT_POSITION_FOLLOWING)) return;
+        if (userScrolled) return;
+        requestAnimationFrame(() => target.scrollIntoView({ behavior: 'instant', block: 'start' }));
+      };
+
+      if (typeof Swiper === 'undefined') { realignHash(); return; }
       new Swiper(root.querySelector('.swiper'), {
         slidesPerView: 1.08,
         spaceBetween: 16,
@@ -212,6 +226,7 @@ function initPressCarousel() {
         pagination: { el: root.querySelector('.press-pagination'), clickable: true },
         breakpoints: { 640: { slidesPerView: 2, spaceBetween: 20 }, 1024: { slidesPerView: 3, spaceBetween: 24 } }
       });
+      realignHash();
     })
     .catch(() => { /* veri okunamazsa bölüm gizli kalır */ });
 }
@@ -250,9 +265,62 @@ function initContactForm() {
     });
   }
 
-  function addFiles(fileArray) {
-    selectedFiles = selectedFiles.concat(Array.from(fileArray));
+  /* Ekler: en fazla 5 dosya, dosya başına 4 MB (sunucu sınırı). Büyük
+     fotoğraflar tarayıcıda küçültülür; böylece telefon fotoğrafları da sığar. */
+  const MAX_FILES = 5;
+  const MAX_BYTES = 4 * 1024 * 1024;
+  const ALLOWED = /^(image\/(jpeg|png|webp|heic|heif)|application\/(pdf|msword|vnd\.openxmlformats-officedocument\.wordprocessingml\.document))$/;
+  const fileErrorEl = document.createElement('p');
+  fileErrorEl.className = 'file-error hidden';
+  fileErrorEl.setAttribute('role', 'alert');
+  fileListEl.insertAdjacentElement('afterend', fileErrorEl);
+
+  function showFileError(msg) {
+    fileErrorEl.textContent = msg || '';
+    fileErrorEl.classList.toggle('hidden', !msg);
+  }
+
+  async function shrinkImage(file) {
+    if (!/^image\/(jpeg|png|webp)$/.test(file.type) || file.size <= 1.5 * 1024 * 1024) return file;
+    try {
+      const bmp = await createImageBitmap(file);
+      const scale = Math.min(1, 2400 / Math.max(bmp.width, bmp.height));
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.round(bmp.width * scale);
+      canvas.height = Math.round(bmp.height * scale);
+      canvas.getContext('2d').drawImage(bmp, 0, 0, canvas.width, canvas.height);
+      const blob = await new Promise((res) => canvas.toBlob(res, 'image/jpeg', 0.85));
+      if (!blob || blob.size >= file.size) return file;
+      return new File([blob], file.name.replace(/\.\w+$/, '') + '.jpg', { type: 'image/jpeg' });
+    } catch {
+      return file;
+    }
+  }
+
+  async function addFiles(fileArray) {
+    const errors = [];
+    for (const raw of Array.from(fileArray)) {
+      if (selectedFiles.length >= MAX_FILES) { errors.push(`En fazla ${MAX_FILES} dosya ekleyebilirsiniz.`); break; }
+      if (!ALLOWED.test(raw.type)) { errors.push(`${raw.name}: yalnızca fotoğraf, PDF veya Word dosyası eklenebilir.`); continue; }
+      const file = await shrinkImage(raw);
+      if (file.size > MAX_BYTES) { errors.push(`${raw.name}: dosya 4 MB'tan büyük.`); continue; }
+      selectedFiles.push(file);
+    }
+    showFileError(errors.join(' '));
     renderFileList();
+  }
+
+  async function uploadFiles() {
+    const links = [];
+    for (const file of selectedFiles) {
+      const body = new FormData();
+      body.append('dosya', file);
+      const res = await fetch('/api/iletisim-dosya', { method: 'POST', body });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.url) throw new Error(`${file.name}: ${data.error || 'yüklenemedi.'}`);
+      links.push(`${file.name}: ${data.url}`);
+    }
+    return links;
   }
 
   dropZone.addEventListener('click', () => fileInput.click());
@@ -324,12 +392,21 @@ function initContactForm() {
     modalStatus.classList.add('hidden');
 
     try {
-      // Not: Web3Forms'un ücretsiz planı dosya eki desteklemiyor (Pro özelliği).
-      // Dosyaların kendisini göndermek yerine, seçilen dosya adlarını mesaja ekliyoruz.
+      // Web3Forms'un ücretsiz planı dosya eki desteklemiyor; dosyalar önce
+      // /api/iletisim-dosya ile Vercel Blob'a yüklenir, bağlantıları mesaja eklenir.
       let messageText = textarea.value.trim();
       if (selectedFiles.length > 0) {
-        const fileNames = selectedFiles.map((file) => file.name).join(', ');
-        messageText += `\n\n--- Eklenmek istenen dosyalar (ayrıca e-posta ile iletilmesi gerekir) ---\n${fileNames}`;
+        modalSubmit.textContent = 'Dosyalar yükleniyor...';
+        let links;
+        try {
+          links = await uploadFiles();
+        } catch (uploadErr) {
+          modalStatus.textContent = `${uploadErr.message} Dosyayı kaldırıp tekrar deneyebilir ya da e-posta ile iletebilirsiniz.`;
+          modalStatus.className = 'contact-modal-status error';
+          return;
+        }
+        modalSubmit.textContent = 'Gönderiliyor...';
+        messageText += `\n\n--- Ekler (${links.length} dosya) ---\n${links.join('\n')}`;
       }
 
       const formData = new FormData();
@@ -352,6 +429,7 @@ function initContactForm() {
         form.reset();
         selectedFiles = [];
         renderFileList();
+        showFileError('');
         setTimeout(closeModal, 2200);
       } else {
         console.error('Web3Forms gönderim hatası:', result);

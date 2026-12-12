@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /basvuru/
+Disallow: /api/
+
+Sitemap: https://gokcehukuklaw.com/sitemap.xml

@@ -7,6 +7,16 @@ export const metadata: Metadata = {
   title: "Kaza Bildir — Gökçe Hukuk Bürosu",
   description:
     "Yeni bir kaza bildirimi başlatın ya da mevcut başvurunuza belge ekleyin.",
+  alternates: { canonical: "/kaza-bildir" },
+  openGraph: {
+    siteName: "Gökçe Hukuk Danışmanlık",
+    locale: "tr_TR",
+    type: "website",
+    url: "/kaza-bildir",
+    title: "Kaza Bildir — Gökçe Hukuk Bürosu",
+    description: "Yeni bir kaza bildirimi başlatın ya da mevcut başvurunuza belge ekleyin.",
+    images: ["/assets/hero/traffic.jpg"],
+  },
 };
 
 function IconYeniBasvuru() {
