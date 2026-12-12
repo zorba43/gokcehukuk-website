@@ -236,6 +236,8 @@ html {
 }
 
 /* Hero photos (Pexels, free license) + brand-tint gradient over each, for palette cohesion */
+/* Gizli slaytların fotoğrafı, JS .ready ekleyene kadar indirilmez (ilk yükleme hızı için) */
+.hero-slide:not(.active):not(.ready) .hero-visual { background-image: none !important; }
 .hero-visual--traffic {
   background:
     radial-gradient(circle at 20% 30%, rgba(20,53,31,0.35), transparent 45%),

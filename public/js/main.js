@@ -10,7 +10,29 @@ document.addEventListener('DOMContentLoaded', () => {
   initContactForm();
   initServiceCarousel();
   initPressCarousel();
+  initLazyBackgrounds();
 });
+
+/* ---------- Ekran dışı arka plan görselleri: bölüm yaklaşınca yükle ---------- */
+function loadBackgrounds(scope) {
+  scope.querySelectorAll('[data-bg]').forEach((el) => {
+    el.style.backgroundImage = `url('${el.dataset.bg}')`;
+    el.removeAttribute('data-bg');
+  });
+}
+function initLazyBackgrounds(scope = document) {
+  const sections = new Set();
+  scope.querySelectorAll('[data-bg]').forEach((el) => sections.add(el.closest('section') || el.parentElement));
+  if (!('IntersectionObserver' in window)) { sections.forEach(loadBackgrounds); return; }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      loadBackgrounds(entry.target);
+      io.unobserve(entry.target);
+    });
+  }, { rootMargin: '600px 0px' });
+  sections.forEach((s) => io.observe(s));
+}
 
 const WEB3FORMS_ACCESS_KEY = '24d7fbe7-d5ac-4017-be15-9fa0c67e3b67';
 
@@ -70,6 +92,11 @@ function initHeroSlider() {
   });
   const dots = Array.from(dotsContainer.children);
 
+  // Diğer slaytların fotoğrafları sayfa yüklendikten sonra indirilir.
+  const warm = () => slides.forEach((s) => s.classList.add('ready'));
+  if (document.readyState === 'complete') setTimeout(warm, 300);
+  else window.addEventListener('load', () => setTimeout(warm, 300), { once: true });
+
   function render() {
     slides.forEach((slide, i) => {
       slide.classList.toggle('active', i === current);
@@ -81,6 +108,7 @@ function initHeroSlider() {
 
   function goTo(index) {
     current = (index + slides.length) % slides.length;
+    slides[current].classList.add('ready');
     render();
     restartAutoplay();
   }
@@ -184,7 +212,7 @@ function initPressCarousel() {
       const wrapper = root.querySelector('.swiper-wrapper');
       wrapper.innerHTML = items.map((h) => {
         const cover = h.gorsel
-          ? `<div class="press-cover" style="background-image:url('${esc(h.gorsel)}')"></div>`
+          ? `<div class="press-cover" data-bg="${esc(h.gorsel)}"></div>`
           : `<div class="press-cover press-cover--art"><span>${esc(h.kategori)}</span></div>`;
         const tag = h.link ? 'a' : 'article';
         const external = /^https?:/i.test(h.link || '');
@@ -204,6 +232,7 @@ function initPressCarousel() {
         </div>`;
       }).join('');
       section.hidden = false;
+      initLazyBackgrounds(section);
 
       // Bölüm sonradan dolduğu için altındaki içerik aşağı kayar; başka sayfadan
       // /#ekibimiz gibi bir bağlantıyla gelindiyse hedefe yeniden hizala.
