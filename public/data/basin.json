@@ -2,6 +2,16 @@
   "_nasil_guncellenir": "Her haber için bir kayıt ekleyin. 'gorsel': assets/basin/ altındaki görselin yolu (boşsa süslü kapak). 'link': kartın gideceği adres (site içi haber sayfası /basin/<ad> veya dış bağlantı). 'tarih' boş bırakılabilir. Liste boşsa Basında Biz bölümü görünmez.",
   "haberler": [
     {
+      "baslik": "Seyit Nuri İlgen İçin Adalet Savaşımız Sürüyor",
+      "kaynak": "Gökçe Hukuk Bürosu",
+      "tarih": "",
+      "kategori": "Basın Açıklaması",
+      "ozet": "Seyit Nuri İlgen'in hayatını kaybettiği olayla ilgili kamu davası açıldı; ceza yargılamasında ailesi ve kurye federasyonuyla birlikte sürecin takipçisiyiz.",
+      "alinti": "",
+      "gorsel": "assets/basin/seyit-nuri-ilgen-dava.jpg",
+      "link": "/basin/seyit-nuri-ilgen-dava"
+    },
+    {
       "baslik": "Trafik Kazalarında Hukuki Haklar ve Motosiklet Sürücülerinin Tazminat Hakları",
       "kaynak": "Hayat Motorcuya Güzel (YouTube)",
       "tarih": "",
