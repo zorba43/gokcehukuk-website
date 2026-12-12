@@ -4,7 +4,7 @@
  */
 const PHONE_DISPLAY = "+90 (533) 427 55 73";
 const PHONE_HREF = "tel:+905334275573";
-const EMAIL = "info@gokcehukuk.com";
+const EMAIL = "gokcehukuk07@gmail.com";
 const ADRES =
   "Elmalı, 1. Sk. Karabayır İş Merkezi No:17, Ofis 62-63-64, 07040 Muratpaşa/Antalya";
 
@@ -39,6 +39,7 @@ export default function SiteFooter() {
             <li>{ADRES}</li>
             <li><a href={PHONE_HREF} className="transition-colors hover:text-gold">{PHONE_DISPLAY}</a></li>
             <li><a href={`mailto:${EMAIL}`} className="transition-colors hover:text-gold">{EMAIL}</a></li>
+            <li>Pazartesi – Cuma: 10:00 – 18:00</li>
           </ul>
         </div>
       </div>

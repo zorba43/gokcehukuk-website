@@ -1,0 +1,49 @@
+{
+  "_nasil_guncellenir": "Her haber için bir kayıt ekleyin. 'gorsel' alanına assets/basin/ klasörüne koyduğunuz dosyanın yolunu yazın (örn. assets/basin/haber1.jpg); boş bırakılırsa kategoriye göre süslü bir kapak gösterilir. 'link' doluysa kart habere bağlanır. 'ornek': true olan kayıtlar ÖRNEK etiketiyle gösterilir — gerçek haberleri eklerken bu kayıtları silin. Liste boşsa Basında Biz bölümü sitede görünmez.",
+  "haberler": [
+    {
+      "baslik": "Trafik Kazalarında Araç Değer Kaybı ve Aktüerya Hesaplamaları Nasıl Yapılır?",
+      "kaynak": "Akdeniz Hukuk Gündemi",
+      "tarih": "Kasım 2026",
+      "kategori": "Basın Röportajı",
+      "ozet": "Av. Gökhan Gökçe ve Av. Fevzi Kurşunlu, yeni Yargıtay kararları ışığında sigorta tahkim süreçlerinde hak sahiplerinin dikkat etmesi gereken aktüeryal kriterleri değerlendirdi.",
+      "alinti": "Doğru aktüeryal raporlama, sigorta uyuşmazlıklarında gerçek zararın eksiksiz tahsil edilmesinin temelidir.",
+      "gorsel": "",
+      "link": "",
+      "ornek": true
+    },
+    {
+      "baslik": "Antalya’da Kira Tespit ve Tahliye Davalarında Zorunlu Arabuluculuk Dönemi",
+      "kaynak": "Bölge Ekonomi & Hukuk TV",
+      "tarih": "Ekim 2026",
+      "kategori": "Televizyon Yayını",
+      "ozet": "Gayrimenkul hukuku uzmanlarımız, ticari ve konut kiralarında arabuluculuk sürecinin mülk sahipleri ve kiracılar açısından sağladığı hızlı çözüm avantajlarını anlattı.",
+      "alinti": "Hazırlıklı çıkılan arabuluculuk görüşmeleri, yıllar sürebilecek tahliye davalarını haftalar içinde çözüme kavuşturabiliyor.",
+      "gorsel": "",
+      "link": "",
+      "ornek": true
+    },
+    {
+      "baslik": "İş Kazalarında Kusur Analizi ve İşverenin Önleyici Hukuk Sorumluluğu",
+      "kaynak": "Antalya İş Dünyası Dergisi",
+      "tarih": "Eylül 2026",
+      "kategori": "Makale & Görüş",
+      "ozet": "Av. Meryem Gökçe, çalışma hayatında iş sağlığı ve güvenliği belgelerinin yargılamadaki ispat gücünü ve işçilik alacaklarının doğru hesaplanmasını kaleme aldı.",
+      "alinti": "Sözleşme ve iş güvenliği süreçlerinin baştan doğru kurgulanması hem çalışanı hem işletmeyi korur.",
+      "gorsel": "",
+      "link": "",
+      "ornek": true
+    },
+    {
+      "baslik": "Akdeniz Hukuk Sempozyumu: Kentsel Dönüşüm ve Taşınmaz Sözleşmeleri Paneli",
+      "kaynak": "Antalya Barosu Bülteni",
+      "tarih": "Ağustos 2026",
+      "kategori": "Panel & Etkinlik",
+      "ozet": "Gökçe Hukuk Danışmanlık ekibi, kat karşılığı inşaat sözleşmelerinde arsa sahiplerinin teminat hakları üzerine panel sunumu gerçekleştirdi.",
+      "alinti": "İnşaat sözleşmelerindeki net teslim takvimi ve teminat maddeleri, ileride doğacak tapu uyuşmazlıklarını önler.",
+      "gorsel": "",
+      "link": "",
+      "ornek": true
+    }
+  ]
+}

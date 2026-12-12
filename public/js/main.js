@@ -6,10 +6,10 @@ document.addEventListener('DOMContentLoaded', () => {
   initHeaderScroll();
   initMobileMenu();
   initHeroSlider();
-  initTestimonialSlider();
   initValueAccordion();
   initContactForm();
   initServiceCarousel();
+  initPressCarousel();
 });
 
 const WEB3FORMS_ACCESS_KEY = '24d7fbe7-d5ac-4017-be15-9fa0c67e3b67';
@@ -100,48 +100,6 @@ function initHeroSlider() {
   restartAutoplay();
 }
 
-/* ---------- Testimonial slider ---------- */
-function initTestimonialSlider() {
-  const root = document.getElementById('testimonial-slider');
-  const dotsContainer = document.getElementById('testimonial-dots');
-  if (!root || !dotsContainer) return;
-
-  const items = Array.from(root.querySelectorAll('.testimonial'));
-  if (items.length === 0) return;
-
-  let current = 0;
-  const AUTOPLAY_MS = 5500;
-  let timer = null;
-
-  items.forEach((_, i) => {
-    const dot = document.createElement('button');
-    dot.className = 'hero-dot' + (i === 0 ? ' active' : '');
-    dot.setAttribute('aria-label', `Yorum ${i + 1}`);
-    dot.addEventListener('click', () => goTo(i));
-    dotsContainer.appendChild(dot);
-  });
-  const dots = Array.from(dotsContainer.children);
-
-  function render() {
-    items.forEach((item, i) => item.classList.toggle('active', i === current));
-    dots.forEach((dot, i) => dot.classList.toggle('active', i === current));
-  }
-
-  function goTo(index) {
-    current = (index + items.length) % items.length;
-    render();
-    restart();
-  }
-
-  function restart() {
-    if (timer) clearInterval(timer);
-    timer = setInterval(() => goTo(current + 1), AUTOPLAY_MS);
-  }
-
-  render();
-  restart();
-}
-
 /* ---------- Value proposition accordion ---------- */
 function initValueAccordion() {
   const root = document.getElementById('value-accordion');
@@ -181,8 +139,25 @@ function initServiceCarousel() {
     a11y: { enabled: true, slideRole: 'group' },
     navigation: { prevEl: root.querySelector('.svc-prev'), nextEl: root.querySelector('.svc-next') },
     on: {
-      slideChange(s) { current.textContent = pad(s.activeIndex + 1); }
+      slideChange(s) {
+        current.textContent = pad(s.activeIndex + 1);
+        showDetail(s.activeIndex);
+      }
     }
+  });
+
+  // Seçili alanın uzun tanıtım paneli (kartların altında)
+  const details = Array.from(document.querySelectorAll('#svc-details .svc-detail'));
+  function showDetail(i) {
+    details.forEach((d) => d.classList.toggle('active', Number(d.dataset.index) === i));
+  }
+
+  // "Detayları İnceleyin" → panele kaydır
+  root.querySelectorAll('[data-svc-more]').forEach((a) => {
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      document.getElementById('svc-details').scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+    });
   });
 
   // Yandaki karta tıklanınca o kart ortaya gelir
@@ -192,6 +167,57 @@ function initServiceCarousel() {
     const idx = slides.indexOf(slide);
     if (idx !== swiper.activeIndex) swiper.slideTo(idx);
   });
+}
+
+/* ---------- Basında Biz: data/basin.json'dan kayan slayt ---------- */
+function initPressCarousel() {
+  const section = document.getElementById('basinda-biz');
+  const root = document.getElementById('press-carousel');
+  if (!section || !root) return;
+
+  const esc = (v) => String(v == null ? '' : v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  fetch('data/basin.json', { cache: 'no-cache' })
+    .then((r) => (r.ok ? r.json() : null))
+    .then((data) => {
+      const items = (data && Array.isArray(data.haberler)) ? data.haberler : [];
+      if (!items.length) return; // içerik yoksa bölüm gizli kalır
+
+      const wrapper = root.querySelector('.swiper-wrapper');
+      wrapper.innerHTML = items.map((h) => {
+        const cover = h.gorsel
+          ? `<div class="press-cover" style="background-image:url('${esc(h.gorsel)}')"></div>`
+          : `<div class="press-cover press-cover--art"><span>${esc(h.kategori)}</span></div>`;
+        const tag = h.link ? 'a' : 'article';
+        const href = h.link ? ` href="${esc(h.link)}" target="_blank" rel="noopener noreferrer"` : '';
+        return `<div class="swiper-slide">
+          <${tag} class="press-card"${href}>
+            ${cover}
+            ${h.ornek ? '<span class="press-sample">Örnek</span>' : ''}
+            <div class="press-body">
+              <p class="press-meta"><span>${esc(h.kategori)}</span>${esc(h.kaynak)} · ${esc(h.tarih)}</p>
+              <h3 class="press-title">${esc(h.baslik)}</h3>
+              <p class="press-summary">${esc(h.ozet)}</p>
+              ${h.alinti ? `<blockquote class="press-quote">“${esc(h.alinti)}”</blockquote>` : ''}
+            </div>
+          </${tag}>
+        </div>`;
+      }).join('');
+      section.hidden = false;
+
+      if (typeof Swiper === 'undefined') return;
+      new Swiper(root.querySelector('.swiper'), {
+        slidesPerView: 1.08,
+        spaceBetween: 16,
+        grabCursor: true,
+        keyboard: { enabled: true, onlyInViewport: true },
+        a11y: { enabled: true },
+        navigation: { prevEl: root.querySelector('.press-prev'), nextEl: root.querySelector('.press-next') },
+        pagination: { el: root.querySelector('.press-pagination'), clickable: true },
+        breakpoints: { 640: { slidesPerView: 2, spaceBetween: 20 }, 1024: { slidesPerView: 3, spaceBetween: 24 } }
+      });
+    })
+    .catch(() => { /* veri okunamazsa bölüm gizli kalır */ });
 }
 
 /* ---------- Contact form: textarea + file upload + info modal ---------- */

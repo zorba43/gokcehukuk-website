@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 const PHONE_DISPLAY = "+90 (533) 427 55 73";
 const PHONE_HREF = "tel:+905334275573";
-const EMAIL = "info@gokcehukuk.com";
+const EMAIL = "gokcehukuk07@gmail.com";
 
 // Harita — büro konumu (Google Maps embed, API anahtarı gerektirmez).
 const MAP_LABEL =

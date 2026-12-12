@@ -60,6 +60,7 @@
       <a href="biz-kimiz.html" class="nav-link">Biz Kimiz</a>
       <a href="#ekibimiz" class="nav-link">Ekibimiz</a>
       <a href="#hizmetler" class="nav-link">Ne Yapıyoruz</a>
+      <a href="#basinda-biz" class="nav-link">Basında Biz</a>
       <a href="/kazabildir" class="nav-link">Kazabildir</a>
       <a href="#iletisim" class="nav-link">İletişim</a>
     </nav>
@@ -81,6 +82,7 @@
       <a href="biz-kimiz.html" class="mobile-nav-link">Biz Kimiz</a>
       <a href="#ekibimiz" class="mobile-nav-link">Ekibimiz</a>
       <a href="#hizmetler" class="mobile-nav-link">Ne Yapıyoruz</a>
+      <a href="#basinda-biz" class="mobile-nav-link">Basında Biz</a>
       <a href="/kazabildir" class="mobile-nav-link">Kazabildir</a>
       <a href="#iletisim" class="mobile-nav-link">İletişim</a>
       <a href="#iletisim" class="mt-4 inline-flex justify-center items-center gap-2 border border-gold text-gold px-5 py-3 rounded-full text-sm font-medium">Ücretsiz Ön Görüşme</a>
@@ -199,6 +201,27 @@
   </div>
 </section>
 
+<!-- ============ BASINDA BİZ ============ -->
+<!-- İçerik public/data/basin.json dosyasından gelir. Haber eklemek/değiştirmek
+     için yalnızca o dosyayı ve assets/basin/ klasöründeki görselleri güncelleyin. -->
+<section id="basinda-biz" class="press-section py-24 px-6 lg:px-10 bg-white" hidden>
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <p class="eyebrow">Basında Biz</p>
+      <h2 class="section-title">Basın Yansımalarımız</h2>
+      <p class="mt-4 text-stone leading-relaxed">Ofisimizin yazılı basın, televizyon yayınları ve hukuk panellerindeki güncel yansımaları.</p>
+    </div>
+    <div id="press-carousel" class="press-carousel">
+      <div class="swiper"><div class="swiper-wrapper"></div></div>
+      <div class="press-nav">
+        <button type="button" class="press-arrow press-prev" aria-label="Önceki haber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <div class="press-pagination"></div>
+        <button type="button" class="press-arrow press-next" aria-label="Sonraki haber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ İLETİŞİM / SORUNUZU BİLDİRİN ============ -->
 <section id="iletisim" class="cta-strip">
   <div class="max-w-[1100px] mx-auto grid md:grid-cols-2 gap-12 lg:gap-16 items-start">
@@ -213,8 +236,8 @@
         bir ücret talep etmiyoruz.
       </p>
       <div class="mt-8 flex flex-col sm:flex-row gap-4">
-        <a href="tel:+902420000000" class="hero-cta hero-cta--outline">Hemen Arayın</a>
-        <a href="mailto:info@gokcehukuklaw.com" class="hero-cta hero-cta--outline">E-posta Gönderin</a>
+        <a href="tel:+905334275573" class="hero-cta hero-cta--outline">Hemen Arayın</a>
+        <a href="mailto:gokcehukuk07@gmail.com" class="hero-cta hero-cta--outline">E-posta Gönderin</a>
       </div>
     </div>
 
@@ -279,16 +302,21 @@
       </p>
     </div>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-2xl mx-auto justify-center">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-4xl mx-auto justify-center">
       <div class="team-card">
         <div class="team-photo"><img src="assets/a1.jpg" alt="Av. Gökhan Gökçe"></div>
         <h3 class="team-name">Av. Gökhan Gökçe</h3>
-        <p class="team-title">Kurucu Ortak<span class="team-title-sub">Kaza ve Ticaret Hukuku Uzmanı</span></p>
+        <p class="team-title">Kurucu Ortak<span class="team-title-sub">Kaza Hukuku, Gayrimenkul Hukuku ve Ceza Hukuku</span></p>
       </div>
       <div class="team-card">
         <div class="team-photo"><img src="assets/aa.jpg" alt="Av. Meryem Gökçe"></div>
         <h3 class="team-name">Av. Meryem Gökçe</h3>
         <p class="team-title">Kıdemli Ortak Avukat<span class="team-title-sub">İş, Aile ve Ticari Hukuk</span></p>
+      </div>
+      <div class="team-card">
+        <div class="team-photo team-photo--placeholder" role="img" aria-label="Av. Fevzi Kurşunlu"><span>FK</span></div>
+        <h3 class="team-name">Av. Fevzi Kurşunlu</h3>
+        <p class="team-title">İş Birlikçi Avukat<span class="team-title-sub">Aktüerya, Araç Değerleme Bilirkişisi</span></p>
       </div>
     </div>
   </div>
@@ -300,6 +328,7 @@
     <div class="text-center max-w-2xl mx-auto mb-14">
       <p class="eyebrow eyebrow--light">Uzmanlık Alanlarımız</p>
       <h2 class="section-title section-title--light">Hangi Konuda Yanınızdayız?</h2>
+      <p class="mt-4 text-cream/70 leading-relaxed">Bir alan seçin; kurumsal yaklaşımımızı, uzman kadromuzu ve çözüm sürecimizi hemen altında inceleyin.</p>
     </div>
 
     <div id="service-carousel" class="svc-carousel">
@@ -315,7 +344,7 @@
                 <p class="svc-card-tag">Kaza Davaları</p>
                 <h3 class="svc-card-title">Kazadan sonra, <em>yalnız</em> değilsiniz.</h3>
                 <p class="svc-card-text">Trafik kazası sonrası tazminat, sigorta ve tüm hukuki süreçlerde ilk andan itibaren yanınızdayız. Maddi ve manevi haklarınızın tam olarak korunması için kararlılıkla mücadele ediyoruz.</p>
-                <a href="/kazabildir" class="svc-card-cta">Kazabildir ile Başlayın <span aria-hidden="true">→</span></a>
+                <a href="#svc-details" class="svc-card-cta" data-svc-more>Detayları İnceleyin <span aria-hidden="true">↓</span></a>
               </div>
             </article>
           </div>
@@ -327,9 +356,9 @@
               </div>
               <div class="svc-card-body">
                 <p class="svc-card-tag">Aile Hukuku</p>
-                <h3 class="svc-card-title">Nafaka, yaşamın <em>devamlılığıdır</em>.</h3>
-                <p class="svc-card-text">Nafaka ve nafaka artışı davalarında, ekonomik dengeyi korumak için yanınızdayız. Haklarınızın sürdürülebilirliği için her adımda titizlikle savunma yapıyoruz.</p>
-                <a href="#iletisim" class="svc-card-cta">Ön Görüşme Talep Edin <span aria-hidden="true">→</span></a>
+                <h3 class="svc-card-title">Hassas süreçlerde, <em>güvenli</em> rehberlik.</h3>
+                <p class="svc-card-text">Anlaşmalı ve çekişmeli boşanma, velayet, nafaka ve mal rejimi tasfiyesi davalarında hassas ve kararlı hukuki temsil sağlıyoruz.</p>
+                <a href="#svc-details" class="svc-card-cta" data-svc-more>Detayları İnceleyin <span aria-hidden="true">↓</span></a>
               </div>
             </article>
           </div>
@@ -341,9 +370,9 @@
               </div>
               <div class="svc-card-body">
                 <p class="svc-card-tag">Ceza Hukuku</p>
-                <h3 class="svc-card-title">Güven <em>suistimal</em> edilemez.</h3>
-                <p class="svc-card-text">TCK 158 kapsamında nitelikli dolandırıcılık suçlamalarında, soruşturmanın ilk anından itibaren güçlü bir savunma sunuyoruz. Haklarınızı korumak için uzman bir yaklaşım benimsiyoruz.</p>
-                <a href="#iletisim" class="svc-card-cta">Ön Görüşme Talep Edin <span aria-hidden="true">→</span></a>
+                <h3 class="svc-card-title">Soruşturma anından itibaren, <em>etkin</em> savunma.</h3>
+                <p class="svc-card-text">Soruşturma ve kovuşturma aşamalarının tamamında etkin savunma ve hukuki koruma desteği sunuyoruz.</p>
+                <a href="#svc-details" class="svc-card-cta" data-svc-more>Detayları İnceleyin <span aria-hidden="true">↓</span></a>
               </div>
             </article>
           </div>
@@ -355,9 +384,23 @@
               </div>
               <div class="svc-card-body">
                 <p class="svc-card-tag">İş Mahkemesi Davaları</p>
-                <h3 class="svc-card-title">Emek, en <em>değerli</em> haktır.</h3>
-                <p class="svc-card-text">İşçi-işveren uyuşmazlıklarında, kıdem tazminatı, fazla mesai ve iş güvencesi davalarında yanınızdayız. Çalışma hayatında adalet için kararlılıkla mücadele ediyoruz.</p>
-                <a href="#iletisim" class="svc-card-cta">Ön Görüşme Talep Edin <span aria-hidden="true">→</span></a>
+                <h3 class="svc-card-title">Emeğinizin karşılığı için, <em>kararlı</em> takip.</h3>
+                <p class="svc-card-text">Kıdem ve ihbar tazminatı, işe iade ve iş kazasından doğan tüm alacaklarda yanınızdayız.</p>
+                <a href="#svc-details" class="svc-card-cta" data-svc-more>Detayları İnceleyin <span aria-hidden="true">↓</span></a>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="svc-card">
+              <div class="svc-card-art" style="background-image:url('assets/hero/realestate.jpg')">
+                <span class="svc-card-index">05</span>
+                <span class="svc-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/><path d="M9 11h.01M15 11h.01"/></svg></span>
+              </div>
+              <div class="svc-card-body">
+                <p class="svc-card-tag">Gayrimenkul Hukuku</p>
+                <h3 class="svc-card-title">Mülkiyet ve tapu süreçlerinde, <em>güvenilir</em> çözümler.</h3>
+                <p class="svc-card-text">Tapu iptal ve tescil, kira uyuşmazlıkları, kat karşılığı inşaat ve kentsel dönüşüm süreçlerinde kapsamlı danışmanlık sunuyoruz.</p>
+                <a href="#svc-details" class="svc-card-cta" data-svc-more>Detayları İnceleyin <span aria-hidden="true">↓</span></a>
               </div>
             </article>
           </div>
@@ -365,37 +408,259 @@
       </div>
       <div class="svc-nav">
         <button type="button" class="svc-arrow svc-prev" aria-label="Önceki alan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
-        <p class="svc-count" aria-hidden="true"><b>01</b><span class="svc-sep"></span><span class="svc-total">04</span></p>
+        <p class="svc-count" aria-hidden="true"><b>01</b><span class="svc-sep"></span><span class="svc-total">05</span></p>
         <button type="button" class="svc-arrow svc-next" aria-label="Sonraki alan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
       </div>
-      <p class="svc-hint">Kaydırarak diğer alanları keşfedin</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ NEDEN BİZ — MÜVEKKİL YORUMLARI ============ -->
-<section id="referanslar" class="py-24 px-6 lg:px-10 bg-cream">
-  <div class="max-w-4xl mx-auto text-center">
-    <p class="eyebrow">Neden Bizi Seçmeliler</p>
-    <h2 class="section-title mb-14">Müvekkillerimiz Ne Diyor?</h2>
-
-    <div id="testimonial-slider" class="relative min-h-[220px]">
-      <blockquote class="testimonial active" data-index="0">
-        <p>"Kaza sonrası ilk dakikadan itibaren yanımızdaydılar, süreci hiç yalnız hissetmeden atlattık."</p>
-        <cite>— A.K., Müvekkil</cite>
-      </blockquote>
-      <blockquote class="testimonial" data-index="1">
-        <p>"Ticari sözleşmemizdeki riskleri önceden görüp bizi korudular. Şeffaf ve net bir yaklaşımları var."</p>
-        <cite>— M.T., Kurumsal Müvekkil</cite>
-      </blockquote>
-      <blockquote class="testimonial" data-index="2">
-        <p>"Boşanma sürecinde hem hukuki hem insani anlamda yanımızda oldular. Gerçekten teşekkür ederiz."</p>
-        <cite>— S.Y., Müvekkil</cite>
-      </blockquote>
+      <p class="svc-hint">Kaydırarak diğer alanları keşfedin · Seçtiğiniz alanın ayrıntıları aşağıda açılır</p>
     </div>
 
-    <div id="testimonial-dots" class="hero-dots mt-8"></div>
-    <p class="mt-6 text-xs text-stone/70 italic">* Yorumlar taslaktır — gerçek müvekkil onaylı referanslarla değiştirilecektir.</p>
+    <div id="svc-details" class="svc-details" aria-live="polite">
+      <article class="svc-detail active" data-index="0" aria-label="Kaza Davaları">
+        <div class="svc-detail-head">
+          <p class="eyebrow eyebrow--light">Kaza Davaları</p>
+          <h3 class="svc-detail-title">Kazadan sonra, <em>yalnız</em> değilsiniz.</h3>
+          <p class="svc-detail-lead">Trafik kazası, iş kazası ve sigorta tahkim süreçlerinde ilk andan itibaren haklarınızı koruyor; kusur analizinden aktüeryal hesaplamaya kadar tüm teknik adımları tek çatı altında yönetiyoruz.</p>
+        </div>
+        <div class="svc-detail-grid">
+          <div class="svc-detail-block">
+            <h4>Kurumsal Yaklaşımımız</h4>
+            <p>Gökçe Hukuk Danışmanlık olarak kaza dosyalarını yalnızca standart bir tazminat talebi olarak görmüyoruz. Kaza tespit tutanakları, adli tıp maluliyet raporları ve sigorta poliçe limitleri uzman avukatlarımız ve iş birlikçi bilirkişilerimiz tarafından birlikte incelenir.</p>
+          </div>
+          <div class="svc-detail-block svc-detail-block--team">
+            <h4>Uzman Kadro</h4>
+            <p>Kaza ve Ceza Hukuku alanında uzman Av. Gökhan Gökçe liderliğinde; Aktüerya ve Araç Değerleme Bilirkişisi Av. Fevzi Kurşunlu’nun teknik raporlamalarıyla dosyalarınız eksiksiz hazırlanır.</p>
+          </div>
+        </div>
+        <div class="svc-vm">
+          <div><span>Vizyonumuz</span><p>Sigorta şirketleri ve yargı mercileri nezdinde hiçbir hak kaybına izin vermeden, belgelendirilmiş bilimsel hesaplamalarla adil tazminata ulaşmak.</p></div>
+          <div><span>Misyonumuz</span><p>Her müvekkilin dosya koşullarını ayrı ayrı ele alarak en hızlı tahsil ve çözüm sürecini şeffaf bilgilendirme ile sunmak.</p></div>
+        </div>
+        <h4 class="svc-sub">Öne Çıkan Hizmetlerimiz</h4>
+        <ul class="svc-features">
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+            <h5>Detaylı Kusur Analizi ve İtiraz Yönetimi</h5>
+            <p>Kaza tespit tutanakları ve trafik bilirkişi raporları teknik verilerle yeniden değerlendirilerek haksız kusur dağılımına karşı itiraz süreçleri yürütülür.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M7 16V9M12 16V5M17 16v-4"/></svg></span>
+            <h5>Aktüerya ve Araç Değer Kaybı Hesaplamaları</h5>
+            <p>Sürekli iş göremezlik, destekten yoksun kalma ve araç değer kaybı kalemleri güncel Yargıtay kriterlerine uygun aktüerya hesaplarıyla belirlenir.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+            <h5>Kişiye Özel Hızlı Çözüm Süreci</h5>
+            <p>Sigorta şirketine başvuru, Sigorta Tahkim Komisyonu ve dava aşamaları her müvekkilin acil ihtiyaçlarına göre önceliklendirilerek en kısa sürede sonuçlandırılır.</p>
+          </li>
+        </ul>
+        <h4 class="svc-sub">Süreç Nasıl İşler?</h4>
+        <ol class="svc-steps">
+          <li><span class="svc-step-no">01</span><span class="svc-step-label">24 Saat Ön İnceleme</span></li>
+          <li><span class="svc-step-no">02</span><span class="svc-step-label">15 Gün Sigorta Başvurusu</span></li>
+          <li><span class="svc-step-no">03</span><span class="svc-step-label">Tahkim &amp; Dava Takibi</span></li>
+        </ol>
+        <div class="svc-detail-ctas">
+          <a href="/kazabildir" class="hero-cta">Kazabildir ile Kazanızı Bildirin →</a>
+          <a href="#iletisim" class="hero-cta hero-cta--outline">Ön Görüşme Talep Edin</a>
+        </div>
+      </article>
+      <article class="svc-detail" data-index="1" aria-label="Aile Hukuku">
+        <div class="svc-detail-head">
+          <p class="eyebrow eyebrow--light">Aile Hukuku</p>
+          <h3 class="svc-detail-title">Hassas süreçlerde, <em>güvenli</em> rehberlik.</h3>
+          <p class="svc-detail-lead">Boşanma, velayet, nafaka ve mal rejimi tasfiyesi gibi yüksek hassasiyet taşıyan aile hukuku uyuşmazlıklarında mahremiyete saygılı, öngörülü ve hak odaklı temsil sunuyoruz.</p>
+        </div>
+        <div class="svc-detail-grid">
+          <div class="svc-detail-block">
+            <h4>Kurumsal Yaklaşımımız</h4>
+            <p>Aile içi uyuşmazlıklarda duygusal yıpranmayı en aza indiren uzlaşmacı protokoller hazırlıyor, anlaşma sağlanamayan durumlarda ise maddi ve manevi haklarınızı koruyan güçlü dava stratejileri kurguluyoruz.</p>
+          </div>
+          <div class="svc-detail-block svc-detail-block--team">
+            <h4>Uzman Kadro</h4>
+            <p>Aile ve Ticari Hukuk alanlarında kıdemli ortak Av. Meryem Gökçe yönetimindeki ekibimiz, mal varlığı tespiti ve nafaka hesaplamalarında uzman finansal analiz desteğiyle çalışır.</p>
+          </div>
+        </div>
+        <div class="svc-vm">
+          <div><span>Vizyonumuz</span><p>Aile bireylerinin ve özellikle çocukların üstün yararını koruyan, kalıcı ve uygulanabilir hukuki çözümler üretmek.</p></div>
+          <div><span>Misyonumuz</span><p>Süreç boyunca her müvekkile düzenli bilgi akışı sağlayarak belirsizliği ortadan kaldırmak ve hakkaniyetli sonuca hızla ulaşmak.</p></div>
+        </div>
+        <h4 class="svc-sub">Öne Çıkan Hizmetlerimiz</h4>
+        <ul class="svc-features">
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+            <h5>Anlaşmalı Boşanma ve Protokol Tasarımı</h5>
+            <p>Tarafların geleceğini güvence altına alan, ileride yeni ihtilaflara yol açmayacak netlikte boşanma protokolleri hazırlanır.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M7 16V9M12 16V5M17 16v-4"/></svg></span>
+            <h5>Mal Rejimi ve Değer Artış Payı Analizi</h5>
+            <p>Edinilmiş mallara katılma alacağı, taşınmaz ve şirket hisselerinin değerleme ve aktüeryal finansal incelemeleri titizlikle yürütülür.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+            <h5>Velayet ve Acil Koruma Tedbirleri</h5>
+            <p>Çocuğun üstün yararı doğrultusunda geçici velayet, iştirak nafakası ve koruma tedbiri başvuruları aynı gün içinde işleme alınır.</p>
+          </li>
+        </ul>
+        <h4 class="svc-sub">Süreç Nasıl İşler?</h4>
+        <ol class="svc-steps">
+          <li><span class="svc-step-no">01</span><span class="svc-step-label">Gizli Ön Görüşme</span></li>
+          <li><span class="svc-step-no">02</span><span class="svc-step-label">Protokol veya Dava Stratejisi</span></li>
+          <li><span class="svc-step-no">03</span><span class="svc-step-label">Durum Raporlaması</span></li>
+        </ol>
+        <div class="svc-detail-ctas">
+          <a href="#iletisim" class="hero-cta">Ön Görüşme Talep Edin →</a>
+          <a href="tel:+905334275573" class="hero-cta hero-cta--outline">Hemen Arayın</a>
+        </div>
+      </article>
+      <article class="svc-detail" data-index="2" aria-label="Ceza Hukuku">
+        <div class="svc-detail-head">
+          <p class="eyebrow eyebrow--light">Ceza Hukuku</p>
+          <h3 class="svc-detail-title">Soruşturma anından itibaren, <em>etkin</em> savunma.</h3>
+          <p class="svc-detail-lead">Ceza soruşturmaları, ifade ve sorgu işlemleri, tutukluluğa itiraz ve ağır ceza davalarında usul güvencelerini eksiksiz işleterek özgürlüğünüzü ve itibarınızı savunuyoruz.</p>
+        </div>
+        <div class="svc-detail-grid">
+          <div class="svc-detail-block">
+            <h4>Kurumsal Yaklaşımımız</h4>
+            <p>Ceza yargılamasında ilk ifade ve delil toplama aşaması davanın seyrini belirler. Dosyadaki her teknik raporu, HTS ve kamera kaydını, kusur incelemelerini hukuka uygunluk süzgecinden geçiriyoruz.</p>
+          </div>
+          <div class="svc-detail-block svc-detail-block--team">
+            <h4>Uzman Kadro</h4>
+            <p>Ceza Hukuku uygulamalarında deneyimli Av. Gökhan Gökçe ve teknik bilirkişi kadromuzla, özellikle taksirli trafik/iş kazası ceza dosyalarında kusur analizini savunmanın merkezine alıyoruz.</p>
+          </div>
+        </div>
+        <div class="svc-vm">
+          <div><span>Vizyonumuz</span><p>Masumiyet karinesi ve adil yargılanma hakkı temelinde, her dosya için tavizsiz ve delil odaklı savunma standardı oluşturmak.</p></div>
+          <div><span>Misyonumuz</span><p>Acil müdahale gerektiren gözaltı, ifade ve adli kontrol süreçlerinde 7/24 ulaşılabilir kalarak müvekkillerimize hızlı hukuki kalkan sağlamak.</p></div>
+        </div>
+        <h4 class="svc-sub">Öne Çıkan Hizmetlerimiz</h4>
+        <ul class="svc-features">
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+            <h5>Teknik Delil ve Kusur İncelemeleri</h5>
+            <p>Trafik, iş güvenliği ve adli tıp raporlarındaki çelişkiler uzman bilirkişi mütalaalarıyla ortaya konularak savunma dosyası güçlendirilir.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M7 16V9M12 16V5M17 16v-4"/></svg></span>
+            <h5>Soruşturma ve İfade Refakati</h5>
+            <p>Emniyet, savcılık ve sulh ceza hakimliği aşamalarında hak kaybını önleyen anlık hukuki temsil sağlanır.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+            <h5>İstinaf, Temyiz ve İnfaz Takibi</h5>
+            <p>Karar sonrası kanun yolları, hükmün açıklanmasının geri bırakılması ve infaz hukuku başvuruları kesintisiz biçimde yönetilir.</p>
+          </li>
+        </ul>
+        <h4 class="svc-sub">Süreç Nasıl İşler?</h4>
+        <ol class="svc-steps">
+          <li><span class="svc-step-no">01</span><span class="svc-step-label">Acil Dosya İnceleme</span></li>
+          <li><span class="svc-step-no">02</span><span class="svc-step-label">İfade &amp; Delil Tespiti</span></li>
+          <li><span class="svc-step-no">03</span><span class="svc-step-label">Duruşma &amp; Kanun Yolu</span></li>
+        </ol>
+        <div class="svc-detail-ctas">
+          <a href="#iletisim" class="hero-cta">Ön Görüşme Talep Edin →</a>
+          <a href="tel:+905334275573" class="hero-cta hero-cta--outline">Hemen Arayın</a>
+        </div>
+      </article>
+      <article class="svc-detail" data-index="3" aria-label="İş Mahkemesi Davaları">
+        <div class="svc-detail-head">
+          <p class="eyebrow eyebrow--light">İş Mahkemesi Davaları</p>
+          <h3 class="svc-detail-title">Emeğinizin karşılığı için, <em>kararlı</em> takip.</h3>
+          <p class="svc-detail-lead">Kıdem ve ihbar tazminatı, fazla mesai, işe iade, mobbing ve iş kazası tazminatlarında hem çalışanlar hem de işverenler için hesaplanmış ve sonuç odaklı hukuki çözümler üretiyoruz.</p>
+        </div>
+        <div class="svc-detail-grid">
+          <div class="svc-detail-block">
+            <h4>Kurumsal Yaklaşımımız</h4>
+            <p>İş hukuku uyuşmazlıklarında arabuluculuk aşaması doğru hesaplama yapılmadığında hak kaybına dönüşebilir. Dava veya arabuluculuk masasına oturmadan önce tüm işçilik alacaklarını ve iş kazası aktüeryasını netleştiriyoruz.</p>
+          </div>
+          <div class="svc-detail-block svc-detail-block--team">
+            <h4>Uzman Kadro</h4>
+            <p>Av. Meryem Gökçe’nin iş hukuku tecrübesi ile Av. Fevzi Kurşunlu’nun aktüeryal tazminat ve iş kazası kusur hesaplamaları tek dosya üzerinde birleşir.</p>
+          </div>
+        </div>
+        <div class="svc-vm">
+          <div><span>Vizyonumuz</span><p>Çalışma hayatındaki uyuşmazlıklarda gerçek ücret, çalışma süresi ve kusur oranlarının tam karşılığını alan şeffaf bir çözüm standardı kurmak.</p></div>
+          <div><span>Misyonumuz</span><p>Zorunlu arabuluculuk ve iş mahkemesi süreçlerini uzatmadan, her müvekkilin dosyasına özel en hızlı tahsilat ve uzlaşma yolunu açmak.</p></div>
+        </div>
+        <h4 class="svc-sub">Öne Çıkan Hizmetlerimiz</h4>
+        <ul class="svc-features">
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+            <h5>Eksiksiz Aktüerya ve Alacak Hesaplaması</h5>
+            <p>Kıdem, ihbar, fazla mesai, yıllık izin ve iş kazası maddi tazminatları dava öncesi uzman aktüerya hesabıyla kuruşu kuruşuna belirlenir.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M7 16V9M12 16V5M17 16v-4"/></svg></span>
+            <h5>İş Kazası Kusur ve SGK Rapor Yönetimi</h5>
+            <p>İş güvenliği ihlalleri, SGK müfettiş raporları ve maluliyet oranları analiz edilerek gerçek sorumluluk dağılımı tespit edilir.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+            <h5>Arabuluculukta Hızlı Çözüm Stratejisi</h5>
+            <p>Müvekkil lehine güçlü müzakere dosyası hazırlanarak pek çok uyuşmazlığın uzun yargılama beklenmeden arabuluculukta sonuçlanması sağlanır.</p>
+          </li>
+        </ul>
+        <h4 class="svc-sub">Süreç Nasıl İşler?</h4>
+        <ol class="svc-steps">
+          <li><span class="svc-step-no">01</span><span class="svc-step-label">Alacak &amp; Aktüerya Hesabı</span></li>
+          <li><span class="svc-step-no">02</span><span class="svc-step-label">Arabuluculuk Müzakeresi</span></li>
+          <li><span class="svc-step-no">03</span><span class="svc-step-label">İş Mahkemesi</span></li>
+        </ol>
+        <div class="svc-detail-ctas">
+          <a href="#iletisim" class="hero-cta">Ön Görüşme Talep Edin →</a>
+          <a href="tel:+905334275573" class="hero-cta hero-cta--outline">Hemen Arayın</a>
+        </div>
+      </article>
+      <article class="svc-detail" data-index="4" aria-label="Gayrimenkul Hukuku">
+        <div class="svc-detail-head">
+          <p class="eyebrow eyebrow--light">Gayrimenkul Hukuku</p>
+          <h3 class="svc-detail-title">Mülkiyet ve tapu süreçlerinde, <em>güvenilir</em> çözümler.</h3>
+          <p class="svc-detail-lead">Antalya ve çevresindeki taşınmaz yatırımlarınız, tapu iptal-tescil davaları, kira ve tahliye süreçleri ile kat karşılığı inşaat sözleşmelerinde önleyici hukuk ve dava hizmeti sunuyoruz.</p>
+        </div>
+        <div class="svc-detail-grid">
+          <div class="svc-detail-block">
+            <h4>Kurumsal Yaklaşımımız</h4>
+            <p>Gayrimenkul uyuşmazlıkları yüksek ekonomik değer taşır ve küçük bir sözleşme boşluğu yıllar süren hak kayıplarına yol açabilir. İmar durumu, tapu şerhleri ve değerleme verilerini uzman ekibimizle baştan sona inceliyoruz.</p>
+          </div>
+          <div class="svc-detail-block svc-detail-block--team">
+            <h4>Uzman Kadro</h4>
+            <p>Gayrimenkul Hukuku alanında uzmanlaşan Av. Gökhan Gökçe koordinasyonunda; harita, imar ve aktüeryal değerleme bilirkişileriyle entegre çalışıyoruz.</p>
+          </div>
+        </div>
+        <div class="svc-vm">
+          <div><span>Vizyonumuz</span><p>Taşınmaz alım-satım, inşaat ve kira ilişkilerinde öngörülebilir, ihtilaftan arındırılmış ve mülkiyet hakkını tam koruyan bir hukuki zemin oluşturmak.</p></div>
+          <div><span>Misyonumuz</span><p>Her müvekkilin taşınmaz portföyüne ve uyuşmazlık niteliğine göre tahliye, tescil veya tazminat sürecini en hızlı ve güvenli yoldan sonuçlandırmak.</p></div>
+        </div>
+        <h4 class="svc-sub">Öne Çıkan Hizmetlerimiz</h4>
+        <ul class="svc-features">
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+            <h5>Tapu İptal, Tescil ve Ortaklığın Giderilmesi</h5>
+            <p>Muris muvazaası, yolsuz tescil, önalım (şufa) ve izale-i şuyu davalarında taşınmaz değerleme analizleriyle stratejik takip yürütülür.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M7 16V9M12 16V5M17 16v-4"/></svg></span>
+            <h5>Kira Tespiti, Tahliye ve Sözleşme İncelemesi</h5>
+            <p>Konut ve ticari işyeri kiralarında uyarlama, kira tespiti, ihtiyaç/temerrüt nedeniyle tahliye ve arabuluculuk süreçleri hızla yönetilir.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+            <h5>Kentsel Dönüşüm ve Kat Karşılığı İnşaat</h5>
+            <p>Müteahhit-arsa sahibi sözleşmelerinin hazırlanması, gecikme cezaları ve eksik iş tazminatları teknik bilirkişi desteğiyle güvenceye alınır.</p>
+          </li>
+        </ul>
+        <h4 class="svc-sub">Süreç Nasıl İşler?</h4>
+        <ol class="svc-steps">
+          <li><span class="svc-step-no">01</span><span class="svc-step-label">Tapu &amp; Sözleşme Denetimi</span></li>
+          <li><span class="svc-step-no">02</span><span class="svc-step-label">Değerleme Analizi</span></li>
+          <li><span class="svc-step-no">03</span><span class="svc-step-label">Arabuluculuk &amp; Dava</span></li>
+        </ol>
+        <div class="svc-detail-ctas">
+          <a href="#iletisim" class="hero-cta">Ön Görüşme Talep Edin →</a>
+          <a href="tel:+905334275573" class="hero-cta hero-cta--outline">Hemen Arayın</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -531,9 +796,10 @@
     <div>
       <h4 class="footer-heading">İletişim</h4>
       <ul class="space-y-2 text-sm text-cream/60">
-        <li>Antalya, Türkiye <em class="not-italic text-cream/40">(adres eklenecek)</em></li>
-        <li>+90 242 000 00 00 <em class="not-italic text-cream/40">(taslak)</em></li>
-        <li>info@gokcehukuklaw.com</li>
+        <li>Elmalı, 1. Sk. Karabayır İş Merkezi No:17, Ofis 62-63-64, 07040 Muratpaşa/Antalya</li>
+        <li><a href="tel:+905334275573" class="footer-link">+90 (533) 427 55 73</a></li>
+        <li><a href="mailto:gokcehukuk07@gmail.com" class="footer-link">gokcehukuk07@gmail.com</a></li>
+        <li>Pazartesi – Cuma: 10:00 – 18:00</li>
       </ul>
     </div>
 
@@ -542,7 +808,7 @@
       <div class="flex gap-3">
         <a href="#" class="social-icon" aria-label="Instagram">IG</a>
         <a href="#" class="social-icon" aria-label="LinkedIn">IN</a>
-        <a href="#" class="social-icon" aria-label="WhatsApp">WA</a>
+        <a href="https://wa.me/905334275573" class="social-icon" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">WA</a>
       </div>
     </div>
   </div>

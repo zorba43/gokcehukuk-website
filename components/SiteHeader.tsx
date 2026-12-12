@@ -11,6 +11,7 @@ const NAV = [
   { href: "/biz-kimiz", label: "Biz Kimiz" },
   { href: "/#ekibimiz", label: "Ekibimiz" },
   { href: "/#hizmetler", label: "Ne Yapıyoruz" },
+  { href: "/#basinda-biz", label: "Basında Biz" },
   { href: "/kazabildir", label: "Kazabildir" },
   { href: "/#iletisim", label: "İletişim" },
 ];

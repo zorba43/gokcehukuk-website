@@ -11,3 +11,4 @@ Nihai versiyonda gerçek ofis/ekip/bölge fotoğraflarıyla değiştirilmesi ön
 | family.jpg | olive tree roots mediterranean | 36681199 | pexels.com/photo/36681199 |
 | innovation.jpg | phone notification city bokeh | 17467939 | pexels.com/photo/17467939 |
 | experience.jpg | lighthouse dramatic coast | 12323405 | pexels.com/photo/12323405 |
+| realestate.jpg | aerial suburban houses | 1546168 | pexels.com/photo/1546168 |
