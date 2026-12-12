@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaza Davaları | Gökçe Hukuk Danışmanlık Antalya</title>
+<meta name="description" content="Trafik kazası, iş kazası ve sigorta tahkim süreçlerinde ilk andan itibaren haklarınızı koruyor; kusur analizinden aktüeryal hesaplamaya kadar tüm teknik adımları tek çatı altında yönetiyoruz.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Tailwind (no-build setup) -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          olive: { DEFAULT: '#14351F', dark: '#0B2013', light: '#1F4A2C' },
+          gold: { DEFAULT: '#C9A15A', light: '#DCBF8A', dark: '#A9803F' },
+          cream: '#F5F4F0',
+          stone: '#8B8B8B'
+        },
+        fontFamily: {
+          serif: ['Fraunces', 'Playfair Display', 'serif'],
+          sans: ['Inter', 'sans-serif']
+        }
+      }
+    }
+  }
+</script>
+
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="bg-cream text-olive-dark font-sans antialiased">
+
+<!-- ============ HEADER ============ -->
+<header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-6 flex items-center justify-between">
+    <div class="flex items-center gap-4 lg:gap-5">
+      <div class="header-seal" aria-hidden="true">
+        <span class="header-seal-number">10.<span class="sparkle">✦</span></span>
+        <span class="header-seal-label">Yılımız</span>
+      </div>
+      <span class="header-divider"></span>
+      <a href="/" class="flex items-center gap-3 group">
+        <img src="/assets/logo-icon-only.png" alt="Gökçe Hukuk Danışmanlık" class="h-11 lg:h-[52px] w-auto">
+        <span class="header-wordmark">
+          GÖKÇE HUKUK
+          <span class="header-wordmark-sub">DANIŞMANLIK BÜROSU</span>
+        </span>
+      </a>
+    </div>
+
+    <nav class="hidden lg:flex items-center gap-10 font-medium text-sm header-nav-text">
+      <a href="/biz-kimiz" class="nav-link">Biz Kimiz</a>
+      <a href="/#ekibimiz" class="nav-link">Ekibimiz</a>
+      <a href="/#hizmetler" class="nav-link">Ne Yapıyoruz</a>
+      <a href="/#basinda-biz" class="nav-link">Basında Biz</a>
+      <a href="/kazabildir" class="nav-link">Kazabildir</a>
+      <a href="/#iletisim" class="nav-link">İletişim</a>
+    </nav>
+
+    <a href="/#iletisim" class="hidden lg:inline-flex items-center gap-2 border border-gold text-gold hover:bg-gold hover:text-olive-dark transition-colors duration-300 px-5 py-2.5 rounded-full text-sm font-medium tracking-wide">
+      Ücretsiz Ön Görüşme
+    </a>
+
+    <button id="mobile-menu-btn" class="lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5 header-nav-text" aria-label="Menüyü aç">
+      <span class="block w-6 h-[1.5px] bg-current"></span>
+      <span class="block w-6 h-[1.5px] bg-current"></span>
+      <span class="block w-4 h-[1.5px] bg-current self-end"></span>
+    </button>
+  </div>
+
+  <!-- Mobile nav panel -->
+  <div id="mobile-menu" class="lg:hidden hidden bg-olive-dark text-cream px-6 pb-8 pt-2">
+    <nav class="flex flex-col gap-1 font-medium">
+      <a href="/biz-kimiz" class="mobile-nav-link">Biz Kimiz</a>
+      <a href="/#ekibimiz" class="mobile-nav-link">Ekibimiz</a>
+      <a href="/#hizmetler" class="mobile-nav-link">Ne Yapıyoruz</a>
+      <a href="/#basinda-biz" class="mobile-nav-link">Basında Biz</a>
+      <a href="/kazabildir" class="mobile-nav-link">Kazabildir</a>
+      <a href="/#iletisim" class="mobile-nav-link">İletişim</a>
+      <a href="/#iletisim" class="mt-4 inline-flex justify-center items-center gap-2 border border-gold text-gold px-5 py-3 rounded-full text-sm font-medium">Ücretsiz Ön Görüşme</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ SAYFA GİRİŞİ ============ -->
+<section class="sd-hero">
+  <div class="sd-hero-visual" style="background-image:url('/assets/hero/traffic.jpg')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-grain"></div>
+  <div class="sd-hero-content">
+    <nav class="sd-crumbs" aria-label="Sayfa yolu"><a href="/">Ana Sayfa</a><span>/</span><a href="/#hizmetler">Uzmanlık Alanları</a><span>/</span><span aria-current="page">Kaza Davaları</span></nav>
+    <p class="eyebrow eyebrow--light">Kaza Davaları</p>
+    <h1 class="sd-title">Kazadan sonra, <em>yalnız</em> değilsiniz.</h1>
+    <p class="sd-lead">Trafik kazası, iş kazası ve sigorta tahkim süreçlerinde ilk andan itibaren haklarınızı koruyor; kusur analizinden aktüeryal hesaplamaya kadar tüm teknik adımları tek çatı altında yönetiyoruz.</p>
+    <ul class="sd-points"><li>Trafik kazası tazminatı</li><li>Araç değer kaybı</li><li>Sigorta tahkim</li></ul>
+    <div class="sd-hero-ctas">
+          <a href="/kazabildir" class="hero-cta">Kazabildir ile Kazanızı Bildirin →</a>
+          <a href="/#iletisim" class="hero-cta hero-cta--outline">Ön Görüşme Talep Edin</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ALAN HAKKINDA ============ -->
+<section class="py-24 px-6 lg:px-10 bg-cream">
+  <div class="max-w-6xl mx-auto sd-about">
+    <div>
+      <p class="eyebrow">Alan Hakkında</p>
+      <h2 class="section-title">Kaza ve Sigorta Hukuku</h2>
+      <p class="sd-text">Sigorta Hukuku, bireylerin ve kurumların gelecekte karşılaşabilecekleri öngörülemeyen risklere (kaza, hastalık, yangın vb.) karşı kendilerini mali olarak güvence altına almalarını sağlayan sigorta ilişkilerini düzenler. Sigorta poliçeleri, genellikle karmaşık teknik terimler ve istisnalar içeren hukuki metinlerdir. Bu durum, riskin gerçekleşmesi anında sigortalı ile sigorta şirketi arasında uyuşmazlıklar yaşanmasına neden olabilir. Hakların tam ve eksiksiz olarak alınabilmesi, poliçe şartlarının doğru yorumlanması ve sigorta şirketlerinin keyfi uygulamalarına karşı durulabilmesi için bu alanda uzman bir avukatlık hizmeti almak büyük önem taşır.</p>
+      <h3 class="sd-subhead">Kurumsal Yaklaşımımız</h3>
+      <p class="sd-text">Gökçe Hukuk Danışmanlık olarak kaza dosyalarını yalnızca standart bir tazminat talebi olarak görmüyoruz. Kaza tespit tutanakları, adli tıp maluliyet raporları ve sigorta poliçe limitleri uzman avukatlarımız ve iş birlikçi bilirkişilerimiz tarafından birlikte incelenir.</p>
+    </div>
+    <figure class="sd-figure">
+      <img src="/assets/hizmetler/kaza.jpg" alt="Kaza Davaları" loading="lazy">
+      <figcaption class="sd-team">
+        <span>Uzman Kadro</span>
+        <p>Kaza ve Ceza Hukuku alanında uzman Av. Gökhan Gökçe liderliğinde; Aktüerya ve Araç Değerleme Bilirkişisi Av. Fevzi Kurşunlu’nun teknik raporlamalarıyla dosyalarınız eksiksiz hazırlanır.</p>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ HİZMET KAPSAMI ============ -->
+<section class="py-24 px-6 lg:px-10 bg-white">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <p class="eyebrow">Hizmet Kapsamımız</p>
+      <h2 class="section-title">Bu alanda <em>neler</em> yapıyoruz?</h2>
+      <p class="mt-4 text-stone leading-relaxed">Büromuzun Kaza ve Sigorta Hukuku alanında sunduğu başlıca hizmetler.</p>
+    </div>
+    <ul class="sd-items">
+      <li class="sd-item">
+        <span class="sd-item-no">01</span>
+        <div><h3>Trafik kazalarından kaynaklanan maddi ve manevi tazminat davaları</h3><p>Yaralanmalı veya ölümlü trafik kazaları sonucunda ortaya çıkan araç hasarı, değer kaybı, tedavi giderleri ve manevi zararların sigorta şirketlerinden veya sorumlu taraflardan tahsilini sağlar.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">02</span>
+        <div><h3>Hayat ve maluliyet sigortası uyuşmazlıkları</h3><p>Hayat sigortası poliçelerinden doğan hakların mirasçılar adına talep edilmesi veya kaza sonucu oluşan kalıcı sakatlık durumlarında maluliyet tazminatının alınması için hukuki süreçleri yönetir.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">03</span>
+        <div><h3>Yangın, sel ve diğer afetlere ilişkin sigorta tazminat talepleri</h3><p>Konut veya iş yerlerinde meydana gelen hasarların, kasko ve konut sigortası poliçeleri kapsamında sigorta şirketinden tazmin edilmesini hedefler.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">04</span>
+        <div><h3>Sigorta poliçelerinin yorumlanması ve rizikonun kapsamına ilişkin uyuşmazlıklar</h3><p>Sigorta şirketinin, meydana gelen hasarın poliçe teminatı dışında kaldığı yönündeki iddialarına karşı, poliçe şartlarını müvekkil lehine yorumlayarak hak mücadelesi verir.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">05</span>
+        <div><h3>Sigorta Tahkim Komisyonu başvuruları</h3><p>Sigorta uyuşmazlıklarının daha hızlı çözüme kavuşturulması için Sigorta Tahkim Komisyonu nezdinde gerekli başvuruların yapılmasını ve sürecin takibini içerir.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">06</span>
+        <div><h3>Rücu davalarının açılması ve takibi</h3><p>Sigorta şirketinin, sigortalısına ödediği tazminatı, zarara neden olan asıl sorumlu üçüncü kişilerden geri almak için açtığı davalarda tarafları temsil eder.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">07</span>
+        <div><h3>Özel sağlık sigortası ve mesleki sorumluluk sigortası uyuşmazlıkları</h3><p>Sağlık harcamalarının veya mesleki hatalardan kaynaklanan zararların ilgili sigorta poliçesi kapsamında karşılanması için gerekli hukuki işlemleri yürütür.</p></div>
+      </li>
+    </ul>
+    <blockquote class="sd-quote">Risklerin gerçekleşmesi durumunda, büromuz müvekkillerinin sigorta poliçeleriyle güvence altına alınmış haklarını kararlılıkla savunarak mağduriyet yaşamalarını önlemeyi ilke edinmiştir.</blockquote>
+  </div>
+</section>
+
+<!-- ============ VİZYON, ÖNE ÇIKANLAR, SÜREÇ ============ -->
+<section class="py-24 px-6 lg:px-10 bg-olive text-cream">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <p class="eyebrow eyebrow--light">Nasıl Çalışıyoruz</p>
+      <h2 class="section-title section-title--light">Vizyon, yöntem ve <em>süreç</em></h2>
+    </div>
+    <div class="svc-vm">
+          <div><span>Vizyonumuz</span><p>Sigorta şirketleri ve yargı mercileri nezdinde hiçbir hak kaybına izin vermeden, belgelendirilmiş bilimsel hesaplamalarla adil tazminata ulaşmak.</p></div>
+          <div><span>Misyonumuz</span><p>Her müvekkilin dosya koşullarını ayrı ayrı ele alarak en hızlı tahsil ve çözüm sürecini şeffaf bilgilendirme ile sunmak.</p></div>
+        </div>
+    <h3 class="svc-sub">Öne Çıkan Hizmetlerimiz</h3>
+    <ul class="svc-features">
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+            <h5>Detaylı Kusur Analizi ve İtiraz Yönetimi</h5>
+            <p>Kaza tespit tutanakları ve trafik bilirkişi raporları teknik verilerle yeniden değerlendirilerek haksız kusur dağılımına karşı itiraz süreçleri yürütülür.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M7 16V9M12 16V5M17 16v-4"/></svg></span>
+            <h5>Aktüerya ve Araç Değer Kaybı Hesaplamaları</h5>
+            <p>Sürekli iş göremezlik, destekten yoksun kalma ve araç değer kaybı kalemleri güncel Yargıtay kriterlerine uygun aktüerya hesaplarıyla belirlenir.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+            <h5>Kişiye Özel Hızlı Çözüm Süreci</h5>
+            <p>Sigorta şirketine başvuru, Sigorta Tahkim Komisyonu ve dava aşamaları her müvekkilin acil ihtiyaçlarına göre önceliklendirilerek en kısa sürede sonuçlandırılır.</p>
+          </li>
+        </ul>
+    <h3 class="svc-sub">Süreç Nasıl İşler?</h3>
+    <ol class="svc-steps">
+          <li><span class="svc-step-no">01</span><span class="svc-step-label">24 Saat Ön İnceleme</span></li>
+          <li><span class="svc-step-no">02</span><span class="svc-step-label">15 Gün Sigorta Başvurusu</span></li>
+          <li><span class="svc-step-no">03</span><span class="svc-step-label">Tahkim &amp; Dava Takibi</span></li>
+        </ol>
+    <div class="svc-detail-ctas">
+          <a href="/kazabildir" class="hero-cta">Kazabildir ile Kazanızı Bildirin →</a>
+          <a href="/#iletisim" class="hero-cta hero-cta--outline">Ön Görüşme Talep Edin</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DİĞER ALANLAR ============ -->
+<section class="py-24 px-6 lg:px-10 bg-cream">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <p class="eyebrow">Uzmanlık Alanlarımız</p>
+      <h2 class="section-title">Diğer alanlarımızı inceleyin</h2>
+    </div>
+    <div class="sd-others">
+      <a href="/hizmetler/aile" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hero/family.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">Aile Hukuku</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+      <a href="/hizmetler/ceza" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hero/criminal.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">Ceza Hukuku</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+      <a href="/hizmetler/is" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hizmetler/is-kart.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">İş Mahkemesi Davaları</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+      <a href="/hizmetler/gayrimenkul" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hero/realestate.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">Gayrimenkul Hukuku</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+      <a href="/hizmetler/ticaret" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hizmetler/ticaret-kart.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">Ticaret Hukuku</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ İLETİŞİM ŞERİDİ ============ -->
+<section class="cta-strip">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <h2 class="cta-strip-title">Dosyanızı <em>birlikte</em> değerlendirelim.</h2>
+    <p class="cta-strip-desc">Ön değerlendirme için bize ulaşın; size en kısa sürede dönüş yapalım. Ön inceleme için ücret talep etmiyoruz.</p>
+    <div class="svc-detail-ctas">
+      <a href="tel:+905334275573" class="hero-cta">+90 (533) 427 55 73</a>
+      <a href="https://wa.me/905334275573" class="hero-cta hero-cta--outline" target="_blank" rel="noopener noreferrer">WhatsApp'tan Yazın</a>
+      <a href="mailto:gokcehukuk07@gmail.com" class="hero-cta hero-cta--outline">E-posta Gönderin</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-olive-dark text-cream/80 pt-16 pb-8 px-6 lg:px-10">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+    <div>
+      <div class="mb-4">
+        <img src="/assets/logo-trimmed.png" alt="Gökçe Hukuk Danışmanlık" class="h-16 w-auto">
+      </div>
+      <p class="text-sm text-cream/60 leading-relaxed">Antalya merkezli, güvenilir hukuk danışmanlığı.</p>
+    </div>
+
+    <div>
+      <h4 class="footer-heading">Kurumsal</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="/biz-kimiz" class="footer-link">Biz Kimiz</a></li>
+        <li><a href="/#hizmetler" class="footer-link">Hizmet Alanlarımız</a></li>
+        <li><a href="/kazabildir" class="footer-link">Kazabildir</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="footer-heading">İletişim</h4>
+      <ul class="space-y-2 text-sm text-cream/60">
+        <li>Elmalı, 1. Sk. Karabayır İş Merkezi No:17, Ofis 62-63-64, 07040 Muratpaşa/Antalya</li>
+        <li><a href="tel:+905334275573" class="footer-link">+90 (533) 427 55 73</a></li>
+        <li><a href="mailto:gokcehukuk07@gmail.com" class="footer-link">gokcehukuk07@gmail.com</a></li>
+        <li>Pazartesi – Cuma: 10:00 – 18:00</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="footer-heading">Sosyal Medya</h4>
+      <div class="flex gap-3">
+        <a href="#" class="social-icon" aria-label="Instagram">IG</a>
+        <a href="#" class="social-icon" aria-label="LinkedIn">IN</a>
+        <a href="https://wa.me/905334275573" class="social-icon" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">WA</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto border-t border-cream/10 mt-12 pt-6 flex flex-col sm:flex-row justify-between gap-2 text-xs text-cream/40">
+    <p>&copy; 2026 Gökçe Hukuk Danışmanlık. Tüm hakları saklıdır.</p>
+    <p>Kazabildir bir Gökçe Hukuk Danışmanlık girişimidir.</p>
+  </div>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

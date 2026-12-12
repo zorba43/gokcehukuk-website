@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aile Hukuku | Gökçe Hukuk Danışmanlık Antalya</title>
+<meta name="description" content="Boşanma, velayet, nafaka ve mal rejimi tasfiyesi gibi yüksek hassasiyet taşıyan aile hukuku uyuşmazlıklarında mahremiyete saygılı, öngörülü ve hak odaklı temsil sunuyoruz.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Tailwind (no-build setup) -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          olive: { DEFAULT: '#14351F', dark: '#0B2013', light: '#1F4A2C' },
+          gold: { DEFAULT: '#C9A15A', light: '#DCBF8A', dark: '#A9803F' },
+          cream: '#F5F4F0',
+          stone: '#8B8B8B'
+        },
+        fontFamily: {
+          serif: ['Fraunces', 'Playfair Display', 'serif'],
+          sans: ['Inter', 'sans-serif']
+        }
+      }
+    }
+  }
+</script>
+
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="bg-cream text-olive-dark font-sans antialiased">
+
+<!-- ============ HEADER ============ -->
+<header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-6 flex items-center justify-between">
+    <div class="flex items-center gap-4 lg:gap-5">
+      <div class="header-seal" aria-hidden="true">
+        <span class="header-seal-number">10.<span class="sparkle">✦</span></span>
+        <span class="header-seal-label">Yılımız</span>
+      </div>
+      <span class="header-divider"></span>
+      <a href="/" class="flex items-center gap-3 group">
+        <img src="/assets/logo-icon-only.png" alt="Gökçe Hukuk Danışmanlık" class="h-11 lg:h-[52px] w-auto">
+        <span class="header-wordmark">
+          GÖKÇE HUKUK
+          <span class="header-wordmark-sub">DANIŞMANLIK BÜROSU</span>
+        </span>
+      </a>
+    </div>
+
+    <nav class="hidden lg:flex items-center gap-10 font-medium text-sm header-nav-text">
+      <a href="/biz-kimiz" class="nav-link">Biz Kimiz</a>
+      <a href="/#ekibimiz" class="nav-link">Ekibimiz</a>
+      <a href="/#hizmetler" class="nav-link">Ne Yapıyoruz</a>
+      <a href="/#basinda-biz" class="nav-link">Basında Biz</a>
+      <a href="/kazabildir" class="nav-link">Kazabildir</a>
+      <a href="/#iletisim" class="nav-link">İletişim</a>
+    </nav>
+
+    <a href="/#iletisim" class="hidden lg:inline-flex items-center gap-2 border border-gold text-gold hover:bg-gold hover:text-olive-dark transition-colors duration-300 px-5 py-2.5 rounded-full text-sm font-medium tracking-wide">
+      Ücretsiz Ön Görüşme
+    </a>
+
+    <button id="mobile-menu-btn" class="lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5 header-nav-text" aria-label="Menüyü aç">
+      <span class="block w-6 h-[1.5px] bg-current"></span>
+      <span class="block w-6 h-[1.5px] bg-current"></span>
+      <span class="block w-4 h-[1.5px] bg-current self-end"></span>
+    </button>
+  </div>
+
+  <!-- Mobile nav panel -->
+  <div id="mobile-menu" class="lg:hidden hidden bg-olive-dark text-cream px-6 pb-8 pt-2">
+    <nav class="flex flex-col gap-1 font-medium">
+      <a href="/biz-kimiz" class="mobile-nav-link">Biz Kimiz</a>
+      <a href="/#ekibimiz" class="mobile-nav-link">Ekibimiz</a>
+      <a href="/#hizmetler" class="mobile-nav-link">Ne Yapıyoruz</a>
+      <a href="/#basinda-biz" class="mobile-nav-link">Basında Biz</a>
+      <a href="/kazabildir" class="mobile-nav-link">Kazabildir</a>
+      <a href="/#iletisim" class="mobile-nav-link">İletişim</a>
+      <a href="/#iletisim" class="mt-4 inline-flex justify-center items-center gap-2 border border-gold text-gold px-5 py-3 rounded-full text-sm font-medium">Ücretsiz Ön Görüşme</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ SAYFA GİRİŞİ ============ -->
+<section class="sd-hero">
+  <div class="sd-hero-visual" style="background-image:url('/assets/hero/family.jpg')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-grain"></div>
+  <div class="sd-hero-content">
+    <nav class="sd-crumbs" aria-label="Sayfa yolu"><a href="/">Ana Sayfa</a><span>/</span><a href="/#hizmetler">Uzmanlık Alanları</a><span>/</span><span aria-current="page">Aile Hukuku</span></nav>
+    <p class="eyebrow eyebrow--light">Aile Hukuku</p>
+    <h1 class="sd-title">Hassas süreçlerde, <em>güvenli</em> rehberlik.</h1>
+    <p class="sd-lead">Boşanma, velayet, nafaka ve mal rejimi tasfiyesi gibi yüksek hassasiyet taşıyan aile hukuku uyuşmazlıklarında mahremiyete saygılı, öngörülü ve hak odaklı temsil sunuyoruz.</p>
+    <ul class="sd-points"><li>Boşanma</li><li>Velayet ve nafaka</li><li>Mal paylaşımı</li></ul>
+    <div class="sd-hero-ctas">
+          <a href="/#iletisim" class="hero-cta">Ön Görüşme Talep Edin →</a>
+          <a href="tel:+905334275573" class="hero-cta hero-cta--outline">Hemen Arayın</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ALAN HAKKINDA ============ -->
+<section class="py-24 px-6 lg:px-10 bg-cream">
+  <div class="max-w-6xl mx-auto sd-about">
+    <div>
+      <p class="eyebrow">Alan Hakkında</p>
+      <h2 class="section-title">Aile Hukuku</h2>
+      <p class="sd-text">Aile Hukuku, toplumsal yapının temel taşı olan aile kurumunu düzenleyen, son derece hassas ve stratejik bir hukuk dalıdır. 4721 Sayılı Türk Medeni Kanunu'nun temel alt dallarından biri olarak, evlilik birliğinin kurulmasından başlayarak sona ermesine kadar olan tüm süreçleri, eşlerin ve çocukların hak ve yükümlülüklerini kapsamlı bir şekilde ele alır. Aile Mahkemeleri'nin (ve bu mahkemelerin bulunmadığı yerlerde Asliye Hukuk Mahkemeleri'nin) görev alanına giren bu uyuşmazlıklar, kişilerin hayatındaki en mahrem ve önemli dönüm noktalarını içerir. Bu nedenle, söz konusu süreçlerin adil, hakkaniyetli ve en az yıpratıcı şekilde yönetilmesi için alanında uzman bir hukuki destek almak, telafisi güç hak kayıplarının önlenmesi açısından kritik öneme sahiptir.</p>
+      <h3 class="sd-subhead">Kurumsal Yaklaşımımız</h3>
+      <p class="sd-text">Aile içi uyuşmazlıklarda duygusal yıpranmayı en aza indiren uzlaşmacı protokoller hazırlıyor, anlaşma sağlanamayan durumlarda ise maddi ve manevi haklarınızı koruyan güçlü dava stratejileri kurguluyoruz.</p>
+    </div>
+    <figure class="sd-figure">
+      <img src="/assets/hizmetler/aile.jpg" alt="Aile Hukuku" loading="lazy">
+      <figcaption class="sd-team">
+        <span>Uzman Kadro</span>
+        <p>Aile ve Ticari Hukuk alanlarında kıdemli ortak Av. Meryem Gökçe yönetimindeki ekibimiz, mal varlığı tespiti ve nafaka hesaplamalarında uzman finansal analiz desteğiyle çalışır.</p>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ HİZMET KAPSAMI ============ -->
+<section class="py-24 px-6 lg:px-10 bg-white">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <p class="eyebrow">Hizmet Kapsamımız</p>
+      <h2 class="section-title">Bu alanda <em>neler</em> yapıyoruz?</h2>
+      <p class="mt-4 text-stone leading-relaxed">Büromuzun Aile Hukuku alanında sunduğu başlıca hizmetler.</p>
+    </div>
+    <ul class="sd-items">
+      <li class="sd-item">
+        <span class="sd-item-no">01</span>
+        <div><h3>Evlilik öncesi mal paylaşımı sözleşmelerinin düzenlenmesi</h3><p>Bu sözleşme ile evlilik birliği içinde edinilecek malların nasıl paylaşılacağı önceden belirlenerek gelecekteki olası uyuşmazlıklar önlenir.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">02</span>
+        <div><h3>Nişanın bozulmasından kaynaklı maddi ve manevi tazminat davaları</h3><p>Nişanın haksız bir nedenle bozulması sonucu uğranılan maddi zararların ve manevi yıpranmanın telafisi için hukuki süreçlerin yürütülmesini kapsar.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">03</span>
+        <div><h3>Anlaşmalı boşanma davası açılması ve takibi</h3><p>Eşlerin boşanma ve ferileri (nafaka, velayet, tazminat) konusunda anlaşmaya vardığı durumlarda, sürecin protokole uygun ve hızlı bir şekilde sonuçlandırılmasını sağlar.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">04</span>
+        <div><h3>Çekişmeli boşanma davası açılması ve takibi</h3><p>Tarafların anlaşamadığı durumlarda, müvekkilin haklarını (velayet, nafaka, mal paylaşımı, tazminat) mahkeme nezdinde en güçlü şekilde savunarak adil bir sonuca ulaşmayı hedefler.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">05</span>
+        <div><h3>Mal rejiminin tasfiyesi davası açılması ve takibi</h3><p>Boşanma kararının kesinleşmesinin ardından, evlilik birliği içinde edinilmiş malların yasal düzenlemelere uygun olarak paylaştırılması sürecini yönetir.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">06</span>
+        <div><h3>Boşanma sonrası maddi ve manevi tazminat davası açılması ve takibi</h3><p>Boşanmaya neden olan olaylarda kusurlu olan taraftan, diğer tarafın uğradığı zararların tazmini için gerekli hukuki işlemleri içerir.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">07</span>
+        <div><h3>Soybağı ve babalık davaları açılması ve takibi</h3><p>Çocuk ile anne-baba arasındaki hukuki bağın kurulması veya reddedilmesine yönelik davaların yürütülmesini sağlar.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">08</span>
+        <div><h3>Yabancı mahkeme boşanma kararlarının tanıma ve tenfizi</h3><p>Yurt dışında verilen boşanma kararlarının Türkiye'de de hukuken geçerli hale getirilmesi için gerekli davaların açılması ve takibini kapsar.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">09</span>
+        <div><h3>Velayetin değiştirilmesi ve kaldırılması davaları</h3><p>Boşanma sonrası değişen koşullar nedeniyle çocuğun velayetinin yeniden düzenlenmesi veya kaldırılmasına yönelik hukuki süreçleri yönetir.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">10</span>
+        <div><h3>Nafakanın yeniden belirlenmesi davaları</h3><p>Tarafların ekonomik durumlarındaki değişikliklere bağlı olarak mevcut nafaka miktarının artırılması, azaltılması veya kaldırılması için dava açılmasını içerir.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">11</span>
+        <div><h3>Şiddet gösteren eşin evden uzaklaştırılması davaları</h3><p>Aile içi şiddete maruz kalan tarafın ve çocukların korunması amacıyla, şiddet uygulayan eş hakkında uzaklaştırma kararı alınmasını sağlar.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">12</span>
+        <div><h3>Aile içi şiddet ve benzeri hallerde tedbir kararı alınması</h3><p>6284 sayılı Kanun kapsamında, şiddet mağdurları için koruyucu ve önleyici tedbir kararlarının (iletişim araçlarıyla rahatsız etmeme, adrese yaklaşmama vb.) mahkemeden talep edilmesini kapsar.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">13</span>
+        <div><h3>Evlat edinmeden kaynaklı uyuşmazlıkların çözümü</h3><p>Evlat edinme sürecinin yasal prosedürlere uygun olarak yürütülmesi ve bu süreçte ortaya çıkabilecek hukuki sorunların çözümünü hedefler.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">14</span>
+        <div><h3>Ziynet alacağı davalarının açılması ve takibi</h3><p>Evlilik sırasında kadına hediye edilen ziynet eşyalarının boşanma durumunda iadesi için gerekli hukuki mücadelenin verilmesini sağlar.</p></div>
+      </li>
+    </ul>
+    <blockquote class="sd-quote">Aile Hukuku alanındaki uzmanlığımız, müvekkillerimizin hayatlarının bu en hassas dönemlerinde haklarının titizlikle korunmasını ve geleceklerini hukuki güvence altına almalarını sağlamaktadır.</blockquote>
+  </div>
+</section>
+
+<!-- ============ VİZYON, ÖNE ÇIKANLAR, SÜREÇ ============ -->
+<section class="py-24 px-6 lg:px-10 bg-olive text-cream">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <p class="eyebrow eyebrow--light">Nasıl Çalışıyoruz</p>
+      <h2 class="section-title section-title--light">Vizyon, yöntem ve <em>süreç</em></h2>
+    </div>
+    <div class="svc-vm">
+          <div><span>Vizyonumuz</span><p>Aile bireylerinin ve özellikle çocukların üstün yararını koruyan, kalıcı ve uygulanabilir hukuki çözümler üretmek.</p></div>
+          <div><span>Misyonumuz</span><p>Süreç boyunca her müvekkile düzenli bilgi akışı sağlayarak belirsizliği ortadan kaldırmak ve hakkaniyetli sonuca hızla ulaşmak.</p></div>
+        </div>
+    <h3 class="svc-sub">Öne Çıkan Hizmetlerimiz</h3>
+    <ul class="svc-features">
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+            <h5>Anlaşmalı Boşanma ve Protokol Tasarımı</h5>
+            <p>Tarafların geleceğini güvence altına alan, ileride yeni ihtilaflara yol açmayacak netlikte boşanma protokolleri hazırlanır.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M7 16V9M12 16V5M17 16v-4"/></svg></span>
+            <h5>Mal Rejimi ve Değer Artış Payı Analizi</h5>
+            <p>Edinilmiş mallara katılma alacağı, taşınmaz ve şirket hisselerinin değerleme ve aktüeryal finansal incelemeleri titizlikle yürütülür.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+            <h5>Velayet ve Acil Koruma Tedbirleri</h5>
+            <p>Çocuğun üstün yararı doğrultusunda geçici velayet, iştirak nafakası ve koruma tedbiri başvuruları aynı gün içinde işleme alınır.</p>
+          </li>
+        </ul>
+    <h3 class="svc-sub">Süreç Nasıl İşler?</h3>
+    <ol class="svc-steps">
+          <li><span class="svc-step-no">01</span><span class="svc-step-label">Gizli Ön Görüşme</span></li>
+          <li><span class="svc-step-no">02</span><span class="svc-step-label">Protokol veya Dava Stratejisi</span></li>
+          <li><span class="svc-step-no">03</span><span class="svc-step-label">Durum Raporlaması</span></li>
+        </ol>
+    <div class="svc-detail-ctas">
+          <a href="/#iletisim" class="hero-cta">Ön Görüşme Talep Edin →</a>
+          <a href="tel:+905334275573" class="hero-cta hero-cta--outline">Hemen Arayın</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DİĞER ALANLAR ============ -->
+<section class="py-24 px-6 lg:px-10 bg-cream">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <p class="eyebrow">Uzmanlık Alanlarımız</p>
+      <h2 class="section-title">Diğer alanlarımızı inceleyin</h2>
+    </div>
+    <div class="sd-others">
+      <a href="/hizmetler/kaza" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hero/traffic.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">Kaza Davaları</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+      <a href="/hizmetler/ceza" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hero/criminal.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">Ceza Hukuku</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+      <a href="/hizmetler/is" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hizmetler/is-kart.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">İş Mahkemesi Davaları</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+      <a href="/hizmetler/gayrimenkul" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hero/realestate.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">Gayrimenkul Hukuku</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+      <a href="/hizmetler/ticaret" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hizmetler/ticaret-kart.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">Ticaret Hukuku</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ İLETİŞİM ŞERİDİ ============ -->
+<section class="cta-strip">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <h2 class="cta-strip-title">Dosyanızı <em>birlikte</em> değerlendirelim.</h2>
+    <p class="cta-strip-desc">Ön değerlendirme için bize ulaşın; size en kısa sürede dönüş yapalım. Ön inceleme için ücret talep etmiyoruz.</p>
+    <div class="svc-detail-ctas">
+      <a href="tel:+905334275573" class="hero-cta">+90 (533) 427 55 73</a>
+      <a href="https://wa.me/905334275573" class="hero-cta hero-cta--outline" target="_blank" rel="noopener noreferrer">WhatsApp'tan Yazın</a>
+      <a href="mailto:gokcehukuk07@gmail.com" class="hero-cta hero-cta--outline">E-posta Gönderin</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-olive-dark text-cream/80 pt-16 pb-8 px-6 lg:px-10">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+    <div>
+      <div class="mb-4">
+        <img src="/assets/logo-trimmed.png" alt="Gökçe Hukuk Danışmanlık" class="h-16 w-auto">
+      </div>
+      <p class="text-sm text-cream/60 leading-relaxed">Antalya merkezli, güvenilir hukuk danışmanlığı.</p>
+    </div>
+
+    <div>
+      <h4 class="footer-heading">Kurumsal</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="/biz-kimiz" class="footer-link">Biz Kimiz</a></li>
+        <li><a href="/#hizmetler" class="footer-link">Hizmet Alanlarımız</a></li>
+        <li><a href="/kazabildir" class="footer-link">Kazabildir</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="footer-heading">İletişim</h4>
+      <ul class="space-y-2 text-sm text-cream/60">
+        <li>Elmalı, 1. Sk. Karabayır İş Merkezi No:17, Ofis 62-63-64, 07040 Muratpaşa/Antalya</li>
+        <li><a href="tel:+905334275573" class="footer-link">+90 (533) 427 55 73</a></li>
+        <li><a href="mailto:gokcehukuk07@gmail.com" class="footer-link">gokcehukuk07@gmail.com</a></li>
+        <li>Pazartesi – Cuma: 10:00 – 18:00</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="footer-heading">Sosyal Medya</h4>
+      <div class="flex gap-3">
+        <a href="#" class="social-icon" aria-label="Instagram">IG</a>
+        <a href="#" class="social-icon" aria-label="LinkedIn">IN</a>
+        <a href="https://wa.me/905334275573" class="social-icon" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">WA</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto border-t border-cream/10 mt-12 pt-6 flex flex-col sm:flex-row justify-between gap-2 text-xs text-cream/40">
+    <p>&copy; 2026 Gökçe Hukuk Danışmanlık. Tüm hakları saklıdır.</p>
+    <p>Kazabildir bir Gökçe Hukuk Danışmanlık girişimidir.</p>
+  </div>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

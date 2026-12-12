@@ -141,23 +141,8 @@ function initServiceCarousel() {
     on: {
       slideChange(s) {
         current.textContent = pad(s.activeIndex + 1);
-        showDetail(s.activeIndex);
       }
     }
-  });
-
-  // Seçili alanın uzun tanıtım paneli (kartların altında)
-  const details = Array.from(document.querySelectorAll('#svc-details .svc-detail'));
-  function showDetail(i) {
-    details.forEach((d) => d.classList.toggle('active', Number(d.dataset.index) === i));
-  }
-
-  // "Detayları İnceleyin" → panele kaydır
-  root.querySelectorAll('[data-svc-more]').forEach((a) => {
-    a.addEventListener('click', (e) => {
-      e.preventDefault();
-      document.getElementById('svc-details').scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
-    });
   });
 
   // Yandaki karta tıklanınca o kart ortaya gelir

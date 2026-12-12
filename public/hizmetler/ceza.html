@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ceza Hukuku | Gökçe Hukuk Danışmanlık Antalya</title>
+<meta name="description" content="Ceza soruşturmaları, ifade ve sorgu işlemleri, tutukluluğa itiraz ve ağır ceza davalarında usul güvencelerini eksiksiz işleterek özgürlüğünüzü ve itibarınızı savunuyoruz.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Tailwind (no-build setup) -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          olive: { DEFAULT: '#14351F', dark: '#0B2013', light: '#1F4A2C' },
+          gold: { DEFAULT: '#C9A15A', light: '#DCBF8A', dark: '#A9803F' },
+          cream: '#F5F4F0',
+          stone: '#8B8B8B'
+        },
+        fontFamily: {
+          serif: ['Fraunces', 'Playfair Display', 'serif'],
+          sans: ['Inter', 'sans-serif']
+        }
+      }
+    }
+  }
+</script>
+
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="bg-cream text-olive-dark font-sans antialiased">
+
+<!-- ============ HEADER ============ -->
+<header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-6 flex items-center justify-between">
+    <div class="flex items-center gap-4 lg:gap-5">
+      <div class="header-seal" aria-hidden="true">
+        <span class="header-seal-number">10.<span class="sparkle">✦</span></span>
+        <span class="header-seal-label">Yılımız</span>
+      </div>
+      <span class="header-divider"></span>
+      <a href="/" class="flex items-center gap-3 group">
+        <img src="/assets/logo-icon-only.png" alt="Gökçe Hukuk Danışmanlık" class="h-11 lg:h-[52px] w-auto">
+        <span class="header-wordmark">
+          GÖKÇE HUKUK
+          <span class="header-wordmark-sub">DANIŞMANLIK BÜROSU</span>
+        </span>
+      </a>
+    </div>
+
+    <nav class="hidden lg:flex items-center gap-10 font-medium text-sm header-nav-text">
+      <a href="/biz-kimiz" class="nav-link">Biz Kimiz</a>
+      <a href="/#ekibimiz" class="nav-link">Ekibimiz</a>
+      <a href="/#hizmetler" class="nav-link">Ne Yapıyoruz</a>
+      <a href="/#basinda-biz" class="nav-link">Basında Biz</a>
+      <a href="/kazabildir" class="nav-link">Kazabildir</a>
+      <a href="/#iletisim" class="nav-link">İletişim</a>
+    </nav>
+
+    <a href="/#iletisim" class="hidden lg:inline-flex items-center gap-2 border border-gold text-gold hover:bg-gold hover:text-olive-dark transition-colors duration-300 px-5 py-2.5 rounded-full text-sm font-medium tracking-wide">
+      Ücretsiz Ön Görüşme
+    </a>
+
+    <button id="mobile-menu-btn" class="lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5 header-nav-text" aria-label="Menüyü aç">
+      <span class="block w-6 h-[1.5px] bg-current"></span>
+      <span class="block w-6 h-[1.5px] bg-current"></span>
+      <span class="block w-4 h-[1.5px] bg-current self-end"></span>
+    </button>
+  </div>
+
+  <!-- Mobile nav panel -->
+  <div id="mobile-menu" class="lg:hidden hidden bg-olive-dark text-cream px-6 pb-8 pt-2">
+    <nav class="flex flex-col gap-1 font-medium">
+      <a href="/biz-kimiz" class="mobile-nav-link">Biz Kimiz</a>
+      <a href="/#ekibimiz" class="mobile-nav-link">Ekibimiz</a>
+      <a href="/#hizmetler" class="mobile-nav-link">Ne Yapıyoruz</a>
+      <a href="/#basinda-biz" class="mobile-nav-link">Basında Biz</a>
+      <a href="/kazabildir" class="mobile-nav-link">Kazabildir</a>
+      <a href="/#iletisim" class="mobile-nav-link">İletişim</a>
+      <a href="/#iletisim" class="mt-4 inline-flex justify-center items-center gap-2 border border-gold text-gold px-5 py-3 rounded-full text-sm font-medium">Ücretsiz Ön Görüşme</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ SAYFA GİRİŞİ ============ -->
+<section class="sd-hero">
+  <div class="sd-hero-visual" style="background-image:url('/assets/hero/criminal.jpg')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-grain"></div>
+  <div class="sd-hero-content">
+    <nav class="sd-crumbs" aria-label="Sayfa yolu"><a href="/">Ana Sayfa</a><span>/</span><a href="/#hizmetler">Uzmanlık Alanları</a><span>/</span><span aria-current="page">Ceza Hukuku</span></nav>
+    <p class="eyebrow eyebrow--light">Ceza Hukuku</p>
+    <h1 class="sd-title">Soruşturma anından itibaren, <em>etkin</em> savunma.</h1>
+    <p class="sd-lead">Ceza soruşturmaları, ifade ve sorgu işlemleri, tutukluluğa itiraz ve ağır ceza davalarında usul güvencelerini eksiksiz işleterek özgürlüğünüzü ve itibarınızı savunuyoruz.</p>
+    <ul class="sd-points"><li>Soruşturma vekilliği</li><li>Tutukluluğa itiraz</li><li>İstinaf ve temyiz</li></ul>
+    <div class="sd-hero-ctas">
+          <a href="/#iletisim" class="hero-cta">Ön Görüşme Talep Edin →</a>
+          <a href="tel:+905334275573" class="hero-cta hero-cta--outline">Hemen Arayın</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ALAN HAKKINDA ============ -->
+<section class="py-24 px-6 lg:px-10 bg-cream">
+  <div class="max-w-6xl mx-auto sd-about">
+    <div>
+      <p class="eyebrow">Alan Hakkında</p>
+      <h2 class="section-title">Ceza Hukuku</h2>
+      <p class="sd-text">Ceza Hukuku, toplum düzenini bozan eylemleri ve bu eylemlere uygulanacak yaptırımları düzenleyen, bireylerin özgürlüğü ve temel hakları ile doğrudan ilişkili bir hukuk alanıdır. Türk Ceza Kanunu ve ilgili mevzuatlar çerçevesinde yürütülen soruşturma ve kovuşturma süreçleri, sanık ve mağdur açısından son derece kritik aşamalar içerir. Bu süreçlerde profesyonel bir hukuki temsil, adil yargılanma hakkının temini, delillerin doğru bir şekilde toplanıp değerlendirilmesi ve hem sanığın hem de mağdurun haklarının eksiksiz korunması için vazgeçilmez bir güvencedir.</p>
+      <h3 class="sd-subhead">Kurumsal Yaklaşımımız</h3>
+      <p class="sd-text">Ceza yargılamasında ilk ifade ve delil toplama aşaması davanın seyrini belirler. Dosyadaki her teknik raporu, HTS ve kamera kaydını, kusur incelemelerini hukuka uygunluk süzgecinden geçiriyoruz.</p>
+    </div>
+    <figure class="sd-figure">
+      <img src="/assets/hizmetler/ceza.jpg" alt="Ceza Hukuku" loading="lazy">
+      <figcaption class="sd-team">
+        <span>Uzman Kadro</span>
+        <p>Ceza Hukuku uygulamalarında deneyimli Av. Gökhan Gökçe ve teknik bilirkişi kadromuzla, özellikle taksirli trafik/iş kazası ceza dosyalarında kusur analizini savunmanın merkezine alıyoruz.</p>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ HİZMET KAPSAMI ============ -->
+<section class="py-24 px-6 lg:px-10 bg-white">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <p class="eyebrow">Hizmet Kapsamımız</p>
+      <h2 class="section-title">Bu alanda <em>neler</em> yapıyoruz?</h2>
+      <p class="mt-4 text-stone leading-relaxed">Büromuzun Ceza Hukuku alanında sunduğu başlıca hizmetler.</p>
+    </div>
+    <ul class="sd-items">
+      <li class="sd-item">
+        <span class="sd-item-no">01</span>
+        <div><h3>Soruşturma aşamasında şüpheli ve mağdur vekilliği</h3><p>Kişilerin ifade ve sorgu süreçlerinde hak kayıplarına uğramasını engellemek ve adil bir sürecin temelini atmak amacıyla kolluk ve savcılık nezdinde hukuki destek sağlanır.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">02</span>
+        <div><h3>Ağır Ceza Mahkemesi'nin görev alanına giren suçlarda sanık müdafiliği</h3><p>Kasten öldürme, yağma gibi ciddi suçlarda, savunma hakkının en etkin şekilde kullanılmasını ve lehe olan tüm delillerin mahkemeye sunulmasını temin eder.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">03</span>
+        <div><h3>Asliye Ceza Mahkemesi'nin görev alanına giren suçlarda sanık müdafiliği</h3><p>Yaralama, tehdit, hakaret gibi suçlarda müvekkilin savunmasını hazırlayarak adil bir yargılama süreci yürütülmesini sağlar.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">04</span>
+        <div><h3>Tutukluluk kararlarına itiraz ve tutuksuz yargılanma talepleri</h3><p>Soruşturma veya kovuşturma aşamasında verilen tutuklama kararlarının hukuka uygunluğunu denetleyerek, tutukluluğun kaldırılması için gerekli başvuruları yapar.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">05</span>
+        <div><h3>Suç duyurusunda bulunma ve müşteki (mağdur) vekilliği</h3><p>Bir suçun mağduru olan müvekkiller adına savcılığa suç duyurusunda bulunulması ve dava sürecinde haklarının takip edilerek failin cezalandırılmasını hedefler.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">06</span>
+        <div><h3>İstinaf ve Temyiz başvurularının yapılması</h3><p>Yerel mahkemeler tarafından verilen kararlara karşı üst mahkemelere (Bölge Adliye Mahkemesi ve Yargıtay) başvurularak kararın yeniden incelenmesini ve hukuka aykırılıkların giderilmesini sağlar.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">07</span>
+        <div><h3>İnfaz hukuku ve cezanın ertelenmesi talepleri</h3><p>Kesinleşmiş mahkumiyet kararlarının infazı sürecinde ortaya çıkan hukuki sorunların çözümü ve yasal şartların varlığı halinde cezanın ertelenmesi için gerekli başvuruları yapar.</p></div>
+      </li>
+    </ul>
+    <blockquote class="sd-quote">Ceza yargılamasının karmaşıklığı ve geri dönülmez sonuçları karşısında, büromuz müvekkillerine sürecin her aşamasında titiz bir hukuki koruma ve stratejik savunma hizmeti sunmaktadır.</blockquote>
+  </div>
+</section>
+
+<!-- ============ VİZYON, ÖNE ÇIKANLAR, SÜREÇ ============ -->
+<section class="py-24 px-6 lg:px-10 bg-olive text-cream">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <p class="eyebrow eyebrow--light">Nasıl Çalışıyoruz</p>
+      <h2 class="section-title section-title--light">Vizyon, yöntem ve <em>süreç</em></h2>
+    </div>
+    <div class="svc-vm">
+          <div><span>Vizyonumuz</span><p>Masumiyet karinesi ve adil yargılanma hakkı temelinde, her dosya için tavizsiz ve delil odaklı savunma standardı oluşturmak.</p></div>
+          <div><span>Misyonumuz</span><p>Acil müdahale gerektiren gözaltı, ifade ve adli kontrol süreçlerinde 7/24 ulaşılabilir kalarak müvekkillerimize hızlı hukuki kalkan sağlamak.</p></div>
+        </div>
+    <h3 class="svc-sub">Öne Çıkan Hizmetlerimiz</h3>
+    <ul class="svc-features">
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+            <h5>Teknik Delil ve Kusur İncelemeleri</h5>
+            <p>Trafik, iş güvenliği ve adli tıp raporlarındaki çelişkiler uzman bilirkişi mütalaalarıyla ortaya konularak savunma dosyası güçlendirilir.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M7 16V9M12 16V5M17 16v-4"/></svg></span>
+            <h5>Soruşturma ve İfade Refakati</h5>
+            <p>Emniyet, savcılık ve sulh ceza hakimliği aşamalarında hak kaybını önleyen anlık hukuki temsil sağlanır.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+            <h5>İstinaf, Temyiz ve İnfaz Takibi</h5>
+            <p>Karar sonrası kanun yolları, hükmün açıklanmasının geri bırakılması ve infaz hukuku başvuruları kesintisiz biçimde yönetilir.</p>
+          </li>
+        </ul>
+    <h3 class="svc-sub">Süreç Nasıl İşler?</h3>
+    <ol class="svc-steps">
+          <li><span class="svc-step-no">01</span><span class="svc-step-label">Acil Dosya İnceleme</span></li>
+          <li><span class="svc-step-no">02</span><span class="svc-step-label">İfade &amp; Delil Tespiti</span></li>
+          <li><span class="svc-step-no">03</span><span class="svc-step-label">Duruşma &amp; Kanun Yolu</span></li>
+        </ol>
+    <div class="svc-detail-ctas">
+          <a href="/#iletisim" class="hero-cta">Ön Görüşme Talep Edin →</a>
+          <a href="tel:+905334275573" class="hero-cta hero-cta--outline">Hemen Arayın</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DİĞER ALANLAR ============ -->
+<section class="py-24 px-6 lg:px-10 bg-cream">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <p class="eyebrow">Uzmanlık Alanlarımız</p>
+      <h2 class="section-title">Diğer alanlarımızı inceleyin</h2>
+    </div>
+    <div class="sd-others">
+      <a href="/hizmetler/kaza" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hero/traffic.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">Kaza Davaları</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+      <a href="/hizmetler/aile" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hero/family.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">Aile Hukuku</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+      <a href="/hizmetler/is" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hizmetler/is-kart.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">İş Mahkemesi Davaları</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+      <a href="/hizmetler/gayrimenkul" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hero/realestate.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">Gayrimenkul Hukuku</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+      <a href="/hizmetler/ticaret" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hizmetler/ticaret-kart.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">Ticaret Hukuku</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ İLETİŞİM ŞERİDİ ============ -->
+<section class="cta-strip">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <h2 class="cta-strip-title">Dosyanızı <em>birlikte</em> değerlendirelim.</h2>
+    <p class="cta-strip-desc">Ön değerlendirme için bize ulaşın; size en kısa sürede dönüş yapalım. Ön inceleme için ücret talep etmiyoruz.</p>
+    <div class="svc-detail-ctas">
+      <a href="tel:+905334275573" class="hero-cta">+90 (533) 427 55 73</a>
+      <a href="https://wa.me/905334275573" class="hero-cta hero-cta--outline" target="_blank" rel="noopener noreferrer">WhatsApp'tan Yazın</a>
+      <a href="mailto:gokcehukuk07@gmail.com" class="hero-cta hero-cta--outline">E-posta Gönderin</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-olive-dark text-cream/80 pt-16 pb-8 px-6 lg:px-10">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+    <div>
+      <div class="mb-4">
+        <img src="/assets/logo-trimmed.png" alt="Gökçe Hukuk Danışmanlık" class="h-16 w-auto">
+      </div>
+      <p class="text-sm text-cream/60 leading-relaxed">Antalya merkezli, güvenilir hukuk danışmanlığı.</p>
+    </div>
+
+    <div>
+      <h4 class="footer-heading">Kurumsal</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="/biz-kimiz" class="footer-link">Biz Kimiz</a></li>
+        <li><a href="/#hizmetler" class="footer-link">Hizmet Alanlarımız</a></li>
+        <li><a href="/kazabildir" class="footer-link">Kazabildir</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="footer-heading">İletişim</h4>
+      <ul class="space-y-2 text-sm text-cream/60">
+        <li>Elmalı, 1. Sk. Karabayır İş Merkezi No:17, Ofis 62-63-64, 07040 Muratpaşa/Antalya</li>
+        <li><a href="tel:+905334275573" class="footer-link">+90 (533) 427 55 73</a></li>
+        <li><a href="mailto:gokcehukuk07@gmail.com" class="footer-link">gokcehukuk07@gmail.com</a></li>
+        <li>Pazartesi – Cuma: 10:00 – 18:00</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="footer-heading">Sosyal Medya</h4>
+      <div class="flex gap-3">
+        <a href="#" class="social-icon" aria-label="Instagram">IG</a>
+        <a href="#" class="social-icon" aria-label="LinkedIn">IN</a>
+        <a href="https://wa.me/905334275573" class="social-icon" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">WA</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto border-t border-cream/10 mt-12 pt-6 flex flex-col sm:flex-row justify-between gap-2 text-xs text-cream/40">
+    <p>&copy; 2026 Gökçe Hukuk Danışmanlık. Tüm hakları saklıdır.</p>
+    <p>Kazabildir bir Gökçe Hukuk Danışmanlık girişimidir.</p>
+  </div>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

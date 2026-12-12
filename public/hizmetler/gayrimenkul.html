@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gayrimenkul Hukuku | Gökçe Hukuk Danışmanlık Antalya</title>
+<meta name="description" content="Antalya ve çevresindeki taşınmaz yatırımlarınız, tapu iptal-tescil davaları, kira ve tahliye süreçleri ile kat karşılığı inşaat sözleşmelerinde önleyici hukuk ve dava hizmeti sunuyoruz.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Tailwind (no-build setup) -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          olive: { DEFAULT: '#14351F', dark: '#0B2013', light: '#1F4A2C' },
+          gold: { DEFAULT: '#C9A15A', light: '#DCBF8A', dark: '#A9803F' },
+          cream: '#F5F4F0',
+          stone: '#8B8B8B'
+        },
+        fontFamily: {
+          serif: ['Fraunces', 'Playfair Display', 'serif'],
+          sans: ['Inter', 'sans-serif']
+        }
+      }
+    }
+  }
+</script>
+
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="bg-cream text-olive-dark font-sans antialiased">
+
+<!-- ============ HEADER ============ -->
+<header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-6 flex items-center justify-between">
+    <div class="flex items-center gap-4 lg:gap-5">
+      <div class="header-seal" aria-hidden="true">
+        <span class="header-seal-number">10.<span class="sparkle">✦</span></span>
+        <span class="header-seal-label">Yılımız</span>
+      </div>
+      <span class="header-divider"></span>
+      <a href="/" class="flex items-center gap-3 group">
+        <img src="/assets/logo-icon-only.png" alt="Gökçe Hukuk Danışmanlık" class="h-11 lg:h-[52px] w-auto">
+        <span class="header-wordmark">
+          GÖKÇE HUKUK
+          <span class="header-wordmark-sub">DANIŞMANLIK BÜROSU</span>
+        </span>
+      </a>
+    </div>
+
+    <nav class="hidden lg:flex items-center gap-10 font-medium text-sm header-nav-text">
+      <a href="/biz-kimiz" class="nav-link">Biz Kimiz</a>
+      <a href="/#ekibimiz" class="nav-link">Ekibimiz</a>
+      <a href="/#hizmetler" class="nav-link">Ne Yapıyoruz</a>
+      <a href="/#basinda-biz" class="nav-link">Basında Biz</a>
+      <a href="/kazabildir" class="nav-link">Kazabildir</a>
+      <a href="/#iletisim" class="nav-link">İletişim</a>
+    </nav>
+
+    <a href="/#iletisim" class="hidden lg:inline-flex items-center gap-2 border border-gold text-gold hover:bg-gold hover:text-olive-dark transition-colors duration-300 px-5 py-2.5 rounded-full text-sm font-medium tracking-wide">
+      Ücretsiz Ön Görüşme
+    </a>
+
+    <button id="mobile-menu-btn" class="lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5 header-nav-text" aria-label="Menüyü aç">
+      <span class="block w-6 h-[1.5px] bg-current"></span>
+      <span class="block w-6 h-[1.5px] bg-current"></span>
+      <span class="block w-4 h-[1.5px] bg-current self-end"></span>
+    </button>
+  </div>
+
+  <!-- Mobile nav panel -->
+  <div id="mobile-menu" class="lg:hidden hidden bg-olive-dark text-cream px-6 pb-8 pt-2">
+    <nav class="flex flex-col gap-1 font-medium">
+      <a href="/biz-kimiz" class="mobile-nav-link">Biz Kimiz</a>
+      <a href="/#ekibimiz" class="mobile-nav-link">Ekibimiz</a>
+      <a href="/#hizmetler" class="mobile-nav-link">Ne Yapıyoruz</a>
+      <a href="/#basinda-biz" class="mobile-nav-link">Basında Biz</a>
+      <a href="/kazabildir" class="mobile-nav-link">Kazabildir</a>
+      <a href="/#iletisim" class="mobile-nav-link">İletişim</a>
+      <a href="/#iletisim" class="mt-4 inline-flex justify-center items-center gap-2 border border-gold text-gold px-5 py-3 rounded-full text-sm font-medium">Ücretsiz Ön Görüşme</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ SAYFA GİRİŞİ ============ -->
+<section class="sd-hero">
+  <div class="sd-hero-visual" style="background-image:url('/assets/hero/realestate.jpg')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-grain"></div>
+  <div class="sd-hero-content">
+    <nav class="sd-crumbs" aria-label="Sayfa yolu"><a href="/">Ana Sayfa</a><span>/</span><a href="/#hizmetler">Uzmanlık Alanları</a><span>/</span><span aria-current="page">Gayrimenkul Hukuku</span></nav>
+    <p class="eyebrow eyebrow--light">Gayrimenkul Hukuku</p>
+    <h1 class="sd-title">Mülkiyet ve tapu süreçlerinde, <em>güvenilir</em> çözümler.</h1>
+    <p class="sd-lead">Antalya ve çevresindeki taşınmaz yatırımlarınız, tapu iptal-tescil davaları, kira ve tahliye süreçleri ile kat karşılığı inşaat sözleşmelerinde önleyici hukuk ve dava hizmeti sunuyoruz.</p>
+    <ul class="sd-points"><li>Tapu iptal ve tescil</li><li>Kira ve tahliye</li><li>Ortaklığın giderilmesi</li></ul>
+    <div class="sd-hero-ctas">
+          <a href="/#iletisim" class="hero-cta">Ön Görüşme Talep Edin →</a>
+          <a href="tel:+905334275573" class="hero-cta hero-cta--outline">Hemen Arayın</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ALAN HAKKINDA ============ -->
+<section class="py-24 px-6 lg:px-10 bg-cream">
+  <div class="max-w-6xl mx-auto sd-about">
+    <div>
+      <p class="eyebrow">Alan Hakkında</p>
+      <h2 class="section-title">Gayrimenkul Hukuku</h2>
+      <p class="sd-text">Gayrimenkul Hukuku, anayasal bir güvence olan mülkiyet hakkının temelini oluşturan taşınmaz mallara (arsa, konut, iş yeri vb.) ilişkin hukuki ilişkileri düzenler. Gayrimenkul alım, satım, kiralama gibi işlemlerin yüksek ekonomik değeri, bu alandaki uyuşmazlıkların büyük maddi kayıplara yol açma riskini de beraberinde getirir. Tapu sicilinin usulüne uygun tutulması, imar hukukuna uyum ve mülkiyetten doğan uyuşmazlıkların çözümü gibi konularda alınacak profesyonel hukuki destek, kişilerin ve kurumların en önemli varlıklarından olan gayrimenkuller üzerindeki haklarını korumak için vazgeçilmezdir.</p>
+      <h3 class="sd-subhead">Kurumsal Yaklaşımımız</h3>
+      <p class="sd-text">Gayrimenkul uyuşmazlıkları yüksek ekonomik değer taşır ve küçük bir sözleşme boşluğu yıllar süren hak kayıplarına yol açabilir. İmar durumu, tapu şerhleri ve değerleme verilerini uzman ekibimizle baştan sona inceliyoruz.</p>
+    </div>
+    <figure class="sd-figure">
+      <img src="/assets/hizmetler/gayrimenkul.jpg" alt="Gayrimenkul Hukuku" loading="lazy">
+      <figcaption class="sd-team">
+        <span>Uzman Kadro</span>
+        <p>Gayrimenkul Hukuku alanında uzmanlaşan Av. Gökhan Gökçe koordinasyonunda; harita, imar ve aktüeryal değerleme bilirkişileriyle entegre çalışıyoruz.</p>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ HİZMET KAPSAMI ============ -->
+<section class="py-24 px-6 lg:px-10 bg-white">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <p class="eyebrow">Hizmet Kapsamımız</p>
+      <h2 class="section-title">Bu alanda <em>neler</em> yapıyoruz?</h2>
+      <p class="mt-4 text-stone leading-relaxed">Büromuzun Gayrimenkul Hukuku alanında sunduğu başlıca hizmetler.</p>
+    </div>
+    <ul class="sd-items">
+      <li class="sd-item">
+        <span class="sd-item-no">01</span>
+        <div><h3>Tapu iptal ve tescil davalarının yürütülmesi</h3><p>Usulsüz, hileli veya hatalı tapu kayıtlarının düzeltilerek mülkiyet hakkının gerçek hak sahibine iadesini sağlamak amacıyla dava süreçlerinin yönetilmesini kapsar.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">02</span>
+        <div><h3>Kira sözleşmelerinin hazırlanması ve tahliye davaları</h3><p>Kiracı ve kiralayanın haklarını koruyan, yasalara uygun kira sözleşmelerinin hazırlanması ve kiracının yasal nedenlerle taşınmazdan tahliyesi için dava açılmasını içerir.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">03</span>
+        <div><h3>Kamulaştırma ve kamulaştırmasız el atma davaları</h3><p>Devlet tarafından özel mülkiyete tabi bir taşınmaza el konulması durumunda, bedel tespiti ve artırımı veya mülkiyetin geri alınması için gerekli hukuki süreçleri yönetir.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">04</span>
+        <div><h3>Kat Mülkiyeti Kanunu'ndan kaynaklanan uyuşmazlıkların çözümü</h3><p>Apartman ve site yönetimleri ile kat malikleri arasında çıkan aidat, ortak alan kullanımı gibi konulardaki anlaşmazlıkların çözümünü hedefler.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">05</span>
+        <div><h3>İzale-i şuyu (ortaklığın giderilmesi) davaları</h3><p>Hisse sahipleri arasında paylaşılamayan taşınmaz malların, mahkeme kararıyla satılarak veya aynen taksim edilerek ortaklığın sona erdirilmesini sağlar.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">06</span>
+        <div><h3>Gayrimenkul satış vaadi sözleşmelerinin düzenlenmesi</h3><p>Taşınmaz satışının ileriki bir tarihte yapılmasını güvence altına alan noter tasdikli sözleşmelerin hukuka uygun şekilde hazırlanmasını kapsar.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">07</span>
+        <div><h3>İpotek tesisi ve kaldırılması işlemleri</h3><p>Alacakların güvence altına alınması amacıyla taşınmazlar üzerinde ipotek kurulması veya borcun ödenmesiyle ipoteğin kaldırılmasına yönelik hukuki işlemleri yürütür.</p></div>
+      </li>
+      <li class="sd-item">
+        <span class="sd-item-no">08</span>
+        <div><h3>Ecrimisil (haksız işgal tazminatı) davaları</h3><p>Bir mülkün, sahibinin rızası olmaksızın kullanılması durumunda, bu kullanım nedeniyle uğranılan zararın tazmini için dava açılmasını sağlar.</p></div>
+      </li>
+    </ul>
+    <blockquote class="sd-quote">Gayrimenkul yatırımlarının ve mülkiyet haklarının hukuki güvence altına alınması, büromuzun bu alandaki öncelikli hedefidir.</blockquote>
+  </div>
+</section>
+
+<!-- ============ VİZYON, ÖNE ÇIKANLAR, SÜREÇ ============ -->
+<section class="py-24 px-6 lg:px-10 bg-olive text-cream">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <p class="eyebrow eyebrow--light">Nasıl Çalışıyoruz</p>
+      <h2 class="section-title section-title--light">Vizyon, yöntem ve <em>süreç</em></h2>
+    </div>
+    <div class="svc-vm">
+          <div><span>Vizyonumuz</span><p>Taşınmaz alım-satım, inşaat ve kira ilişkilerinde öngörülebilir, ihtilaftan arındırılmış ve mülkiyet hakkını tam koruyan bir hukuki zemin oluşturmak.</p></div>
+          <div><span>Misyonumuz</span><p>Her müvekkilin taşınmaz portföyüne ve uyuşmazlık niteliğine göre tahliye, tescil veya tazminat sürecini en hızlı ve güvenli yoldan sonuçlandırmak.</p></div>
+        </div>
+    <h3 class="svc-sub">Öne Çıkan Hizmetlerimiz</h3>
+    <ul class="svc-features">
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+            <h5>Tapu İptal, Tescil ve Ortaklığın Giderilmesi</h5>
+            <p>Muris muvazaası, yolsuz tescil, önalım (şufa) ve izale-i şuyu davalarında taşınmaz değerleme analizleriyle stratejik takip yürütülür.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M7 16V9M12 16V5M17 16v-4"/></svg></span>
+            <h5>Kira Tespiti, Tahliye ve Sözleşme İncelemesi</h5>
+            <p>Konut ve ticari işyeri kiralarında uyarlama, kira tespiti, ihtiyaç/temerrüt nedeniyle tahliye ve arabuluculuk süreçleri hızla yönetilir.</p>
+          </li>
+          <li class="svc-feature">
+            <span class="svc-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+            <h5>Kentsel Dönüşüm ve Kat Karşılığı İnşaat</h5>
+            <p>Müteahhit-arsa sahibi sözleşmelerinin hazırlanması, gecikme cezaları ve eksik iş tazminatları teknik bilirkişi desteğiyle güvenceye alınır.</p>
+          </li>
+        </ul>
+    <h3 class="svc-sub">Süreç Nasıl İşler?</h3>
+    <ol class="svc-steps">
+          <li><span class="svc-step-no">01</span><span class="svc-step-label">Tapu &amp; Sözleşme Denetimi</span></li>
+          <li><span class="svc-step-no">02</span><span class="svc-step-label">Değerleme Analizi</span></li>
+          <li><span class="svc-step-no">03</span><span class="svc-step-label">Arabuluculuk &amp; Dava</span></li>
+        </ol>
+    <div class="svc-detail-ctas">
+          <a href="/#iletisim" class="hero-cta">Ön Görüşme Talep Edin →</a>
+          <a href="tel:+905334275573" class="hero-cta hero-cta--outline">Hemen Arayın</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DİĞER ALANLAR ============ -->
+<section class="py-24 px-6 lg:px-10 bg-cream">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <p class="eyebrow">Uzmanlık Alanlarımız</p>
+      <h2 class="section-title">Diğer alanlarımızı inceleyin</h2>
+    </div>
+    <div class="sd-others">
+      <a href="/hizmetler/kaza" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hero/traffic.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">Kaza Davaları</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+      <a href="/hizmetler/aile" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hero/family.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">Aile Hukuku</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+      <a href="/hizmetler/ceza" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hero/criminal.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">Ceza Hukuku</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+      <a href="/hizmetler/is" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hizmetler/is-kart.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">İş Mahkemesi Davaları</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+      <a href="/hizmetler/ticaret" class="sd-other">
+        <span class="sd-other-img" style="background-image:url('/assets/hizmetler/ticaret-kart.jpg')"></span>
+        <span class="sd-other-body"><span class="sd-other-tag">Ticaret Hukuku</span><span class="sd-other-go">İncele →</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ İLETİŞİM ŞERİDİ ============ -->
+<section class="cta-strip">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <h2 class="cta-strip-title">Dosyanızı <em>birlikte</em> değerlendirelim.</h2>
+    <p class="cta-strip-desc">Ön değerlendirme için bize ulaşın; size en kısa sürede dönüş yapalım. Ön inceleme için ücret talep etmiyoruz.</p>
+    <div class="svc-detail-ctas">
+      <a href="tel:+905334275573" class="hero-cta">+90 (533) 427 55 73</a>
+      <a href="https://wa.me/905334275573" class="hero-cta hero-cta--outline" target="_blank" rel="noopener noreferrer">WhatsApp'tan Yazın</a>
+      <a href="mailto:gokcehukuk07@gmail.com" class="hero-cta hero-cta--outline">E-posta Gönderin</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-olive-dark text-cream/80 pt-16 pb-8 px-6 lg:px-10">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+    <div>
+      <div class="mb-4">
+        <img src="/assets/logo-trimmed.png" alt="Gökçe Hukuk Danışmanlık" class="h-16 w-auto">
+      </div>
+      <p class="text-sm text-cream/60 leading-relaxed">Antalya merkezli, güvenilir hukuk danışmanlığı.</p>
+    </div>
+
+    <div>
+      <h4 class="footer-heading">Kurumsal</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="/biz-kimiz" class="footer-link">Biz Kimiz</a></li>
+        <li><a href="/#hizmetler" class="footer-link">Hizmet Alanlarımız</a></li>
+        <li><a href="/kazabildir" class="footer-link">Kazabildir</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="footer-heading">İletişim</h4>
+      <ul class="space-y-2 text-sm text-cream/60">
+        <li>Elmalı, 1. Sk. Karabayır İş Merkezi No:17, Ofis 62-63-64, 07040 Muratpaşa/Antalya</li>
+        <li><a href="tel:+905334275573" class="footer-link">+90 (533) 427 55 73</a></li>
+        <li><a href="mailto:gokcehukuk07@gmail.com" class="footer-link">gokcehukuk07@gmail.com</a></li>
+        <li>Pazartesi – Cuma: 10:00 – 18:00</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="footer-heading">Sosyal Medya</h4>
+      <div class="flex gap-3">
+        <a href="#" class="social-icon" aria-label="Instagram">IG</a>
+        <a href="#" class="social-icon" aria-label="LinkedIn">IN</a>
+        <a href="https://wa.me/905334275573" class="social-icon" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">WA</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto border-t border-cream/10 mt-12 pt-6 flex flex-col sm:flex-row justify-between gap-2 text-xs text-cream/40">
+    <p>&copy; 2026 Gökçe Hukuk Danışmanlık. Tüm hakları saklıdır.</p>
+    <p>Kazabildir bir Gökçe Hukuk Danışmanlık girişimidir.</p>
+  </div>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>
