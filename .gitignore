@@ -11,3 +11,6 @@ instagram-assets/
 .vercel
 *.tsbuildinfo
 next-env.d.ts
+
+.vercel
+.env*
