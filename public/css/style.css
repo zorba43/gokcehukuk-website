@@ -15,6 +15,7 @@ html {
   color: #F5F4F0;
 }
 .header-wordmark {
+  white-space: nowrap;
   display: block;
   font-family: 'Fraunces', 'Playfair Display', serif;
   font-size: 20px;
@@ -1700,7 +1701,7 @@ a.press-card:hover { transform: translateY(-4px); box-shadow: 0 24px 40px -28px 
 .footer-directions:hover { color: #DCBF8A; }
 
 /* ---------- Header sosyal medya ikonları ---------- */
-.header-social { display: flex; align-items: center; gap: 0.4rem; }
+.header-social { align-items: center; gap: 0.4rem; }
 .header-social-link {
   width: 2.15rem; height: 2.15rem; border-radius: 999px;
   display: inline-flex; align-items: center; justify-content: center;
