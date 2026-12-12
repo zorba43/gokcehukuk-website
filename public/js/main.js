@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initTestimonialSlider();
   initValueAccordion();
   initContactForm();
-  initServiceTabs();
+  initServiceCarousel();
 });
 
 const WEB3FORMS_ACCESS_KEY = '24d7fbe7-d5ac-4017-be15-9fa0c67e3b67';
@@ -159,22 +159,38 @@ function initValueAccordion() {
   });
 }
 
-/* ---------- Uzmanlık alanları: sekme (tab) grubu ---------- */
-function initServiceTabs() {
-  const root = document.getElementById('service-tabs');
-  const panelsRoot = document.getElementById('service-panels');
-  if (!root || !panelsRoot) return;
+/* ---------- Uzmanlık alanları: kaydırmalı kart carousel'i (Swiper) ---------- */
+function initServiceCarousel() {
+  const root = document.getElementById('service-carousel');
+  if (!root || typeof Swiper === 'undefined') return;
 
-  const tabs = Array.from(root.querySelectorAll('.service-tab'));
-  const panels = Array.from(panelsRoot.querySelectorAll('.service-panel'));
+  const el = root.querySelector('.swiper');
+  const slides = Array.from(el.querySelectorAll('.swiper-slide'));
+  const current = root.querySelector('.svc-count b');
+  const pad = (n) => String(n).padStart(2, '0');
+  root.querySelector('.svc-total').textContent = pad(slides.length);
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  tabs.forEach((tab) => {
-    tab.addEventListener('click', () => {
-      const index = tab.dataset.index;
-      tabs.forEach((t) => t.classList.remove('active'));
-      tab.classList.add('active');
-      panels.forEach((p) => p.classList.toggle('active', p.dataset.index === index));
-    });
+  const swiper = new Swiper(el, {
+    slidesPerView: 'auto',
+    centeredSlides: true,
+    speed: reduced ? 0 : 700,
+    grabCursor: true,
+    keyboard: { enabled: true, onlyInViewport: true },
+    mousewheel: { forceToAxis: true, thresholdDelta: 25 },
+    a11y: { enabled: true, slideRole: 'group' },
+    navigation: { prevEl: root.querySelector('.svc-prev'), nextEl: root.querySelector('.svc-next') },
+    on: {
+      slideChange(s) { current.textContent = pad(s.activeIndex + 1); }
+    }
+  });
+
+  // Yandaki karta tıklanınca o kart ortaya gelir
+  el.addEventListener('click', (e) => {
+    const slide = e.target.closest('.swiper-slide');
+    if (!slide) return;
+    const idx = slides.indexOf(slide);
+    if (idx !== swiper.activeIndex) swiper.slideTo(idx);
   });
 }
 

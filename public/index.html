@@ -33,6 +33,7 @@
 </script>
 
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="bg-cream text-olive-dark font-sans antialiased">
@@ -295,75 +296,79 @@
 
 <!-- ============ UZMANLIK ALANLARI ============ -->
 <section id="hizmetler" class="py-24 px-6 lg:px-10 bg-olive text-cream relative overflow-hidden">
-  <div class="max-w-5xl mx-auto relative z-10">
+  <div class="max-w-6xl mx-auto relative z-10">
     <div class="text-center max-w-2xl mx-auto mb-14">
       <p class="eyebrow eyebrow--light">Uzmanlık Alanlarımız</p>
       <h2 class="section-title section-title--light">Hangi Konuda Yanınızdayız?</h2>
     </div>
 
-    <div id="service-tabs" class="service-tabs">
-      <button type="button" class="service-tab active" data-index="0">
-        <svg class="service-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-          <rect x="3" y="11" width="18" height="5" rx="1.5"/>
-          <path d="M6 11l1.5-3.5A1.5 1.5 0 0 1 8.9 6.5h6.2a1.5 1.5 0 0 1 1.4 1L18 11"/>
-          <circle cx="7.5" cy="17.5" r="1.5"/>
-          <circle cx="16.5" cy="17.5" r="1.5"/>
-        </svg>
-        <span>Kaza Davaları</span>
-      </button>
-      <button type="button" class="service-tab" data-index="1">
-        <svg class="service-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-          <path d="M4 11.5 12 4l8 7.5"/>
-          <path d="M6 10v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-9"/>
-          <path d="M10 20v-5h4v5"/>
-        </svg>
-        <span>Aile Hukuku</span>
-      </button>
-      <button type="button" class="service-tab" data-index="2">
-        <svg class="service-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-          <path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z"/>
-        </svg>
-        <span>Ceza Hukuku</span>
-      </button>
-      <button type="button" class="service-tab" data-index="3">
-        <svg class="service-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-          <rect x="3" y="7.5" width="18" height="12" rx="1.5"/>
-          <path d="M8 7.5V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1.5"/>
-          <path d="M3 13h18"/>
-        </svg>
-        <span>İş Mahkemesi Davaları</span>
-      </button>
-    </div>
-
-    <div id="service-panels" class="service-panels">
-      <div class="service-panel active" data-index="0">
-        <h3 class="service-panel-title">Kazadan sonra, <em>yalnız</em> değilsiniz.</h3>
-        <p class="service-panel-text">
-          Trafik kazası sonrası tazminat, sigorta ve tüm hukuki süreçlerde ilk andan itibaren yanınızdayız.
-          Maddi ve manevi haklarınızın tam olarak korunması için kararlılıkla mücadele ediyoruz.
-        </p>
+    <div id="service-carousel" class="svc-carousel">
+      <div class="swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <article class="svc-card">
+              <div class="svc-card-art" style="background-image:url('assets/hero/traffic.jpg')">
+                <span class="svc-card-index">01</span>
+                <span class="svc-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="11" width="18" height="5" rx="1.5"/><path d="M6 11l1.5-3.5A1.5 1.5 0 0 1 8.9 6.5h6.2a1.5 1.5 0 0 1 1.4 1L18 11"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg></span>
+              </div>
+              <div class="svc-card-body">
+                <p class="svc-card-tag">Kaza Davaları</p>
+                <h3 class="svc-card-title">Kazadan sonra, <em>yalnız</em> değilsiniz.</h3>
+                <p class="svc-card-text">Trafik kazası sonrası tazminat, sigorta ve tüm hukuki süreçlerde ilk andan itibaren yanınızdayız. Maddi ve manevi haklarınızın tam olarak korunması için kararlılıkla mücadele ediyoruz.</p>
+                <a href="/kazabildir" class="svc-card-cta">Kazabildir ile Başlayın <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="svc-card">
+              <div class="svc-card-art" style="background-image:url('assets/hero/family.jpg')">
+                <span class="svc-card-index">02</span>
+                <span class="svc-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5"/><path d="M6 10v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-9"/><path d="M10 20v-5h4v5"/></svg></span>
+              </div>
+              <div class="svc-card-body">
+                <p class="svc-card-tag">Aile Hukuku</p>
+                <h3 class="svc-card-title">Nafaka, yaşamın <em>devamlılığıdır</em>.</h3>
+                <p class="svc-card-text">Nafaka ve nafaka artışı davalarında, ekonomik dengeyi korumak için yanınızdayız. Haklarınızın sürdürülebilirliği için her adımda titizlikle savunma yapıyoruz.</p>
+                <a href="#iletisim" class="svc-card-cta">Ön Görüşme Talep Edin <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="svc-card">
+              <div class="svc-card-art" style="background-image:url('assets/hero/criminal.jpg')">
+                <span class="svc-card-index">03</span>
+                <span class="svc-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z"/></svg></span>
+              </div>
+              <div class="svc-card-body">
+                <p class="svc-card-tag">Ceza Hukuku</p>
+                <h3 class="svc-card-title">Güven <em>suistimal</em> edilemez.</h3>
+                <p class="svc-card-text">TCK 158 kapsamında nitelikli dolandırıcılık suçlamalarında, soruşturmanın ilk anından itibaren güçlü bir savunma sunuyoruz. Haklarınızı korumak için uzman bir yaklaşım benimsiyoruz.</p>
+                <a href="#iletisim" class="svc-card-cta">Ön Görüşme Talep Edin <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="svc-card">
+              <div class="svc-card-art" style="background-image:url('assets/hero/commerce.jpg')">
+                <span class="svc-card-index">04</span>
+                <span class="svc-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12" rx="1.5"/><path d="M8 7.5V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1.5"/><path d="M3 13h18"/></svg></span>
+              </div>
+              <div class="svc-card-body">
+                <p class="svc-card-tag">İş Mahkemesi Davaları</p>
+                <h3 class="svc-card-title">Emek, en <em>değerli</em> haktır.</h3>
+                <p class="svc-card-text">İşçi-işveren uyuşmazlıklarında, kıdem tazminatı, fazla mesai ve iş güvencesi davalarında yanınızdayız. Çalışma hayatında adalet için kararlılıkla mücadele ediyoruz.</p>
+                <a href="#iletisim" class="svc-card-cta">Ön Görüşme Talep Edin <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
       </div>
-      <div class="service-panel" data-index="1">
-        <h3 class="service-panel-title">Nafaka, yaşamın <em>devamlılığıdır</em>.</h3>
-        <p class="service-panel-text">
-          Nafaka ve nafaka artışı davalarında, ekonomik dengeyi korumak için yanınızdayız.
-          Haklarınızın sürdürülebilirliği için her adımda titizlikle savunma yapıyoruz.
-        </p>
+      <div class="svc-nav">
+        <button type="button" class="svc-arrow svc-prev" aria-label="Önceki alan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <p class="svc-count" aria-hidden="true"><b>01</b><span class="svc-sep"></span><span class="svc-total">04</span></p>
+        <button type="button" class="svc-arrow svc-next" aria-label="Sonraki alan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
       </div>
-      <div class="service-panel" data-index="2">
-        <h3 class="service-panel-title">Güven <em>suistimal</em> edilemez.</h3>
-        <p class="service-panel-text">
-          TCK 158 kapsamında nitelikli dolandırıcılık suçlamalarında, soruşturmanın ilk anından itibaren
-          güçlü bir savunma sunuyoruz. Haklarınızı korumak için uzman bir yaklaşım benimsiyoruz.
-        </p>
-      </div>
-      <div class="service-panel" data-index="3">
-        <h3 class="service-panel-title">Emek, en <em>değerli</em> haktır.</h3>
-        <p class="service-panel-text">
-          İşçi-işveren uyuşmazlıklarında, kıdem tazminatı, fazla mesai ve iş güvencesi davalarında yanınızdayız.
-          Çalışma hayatında adalet için kararlılıkla mücadele ediyoruz.
-        </p>
-      </div>
+      <p class="svc-hint">Kaydırarak diğer alanları keşfedin</p>
     </div>
   </div>
 </section>
@@ -548,6 +553,7 @@
   </div>
 </footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
