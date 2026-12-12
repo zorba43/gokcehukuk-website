@@ -1,3 +1,13 @@
 # Instagram içerik üretim çalışma alanı — web sitesinin bir parçası değil, repoya eklenmez.
 instagram/
 instagram-assets/
+
+# Next.js (Kazabildir)
+/node_modules
+/.next/
+/out/
+.env
+.env*.local
+.vercel
+*.tsbuildinfo
+next-env.d.ts
