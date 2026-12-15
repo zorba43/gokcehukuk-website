@@ -1771,6 +1771,11 @@ a.press-card:hover { transform: translateY(-4px); box-shadow: 0 24px 40px -28px 
 .pa-video-link a, .pa-back a { color: #A9803F; font-weight: 600; font-size: 0.95rem; }
 .pa-video-link a:hover, .pa-back a:hover { color: #14351F; }
 .pa-back { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid rgba(20,53,31,0.1); }
+.pa-figure--portrait { max-width: 30rem; margin-left: auto; margin-right: auto; }
+.pa-lead { font-family: 'Fraunces', serif; font-size: 1.25rem; line-height: 1.7; color: #14351F; }
+.pa-note { margin-top: 2.5rem !important; padding-top: 1.25rem; border-top: 1px solid rgba(20,53,31,0.1); font-size: 0.85rem; line-height: 1.7; font-style: italic; color: #5C625E; }
+a.article-card { display: block; }
+.pa-body blockquote + p { margin-top: 1.75rem; }
 .pa-others { margin-top: 2rem; display: grid; gap: 1rem; }
 @media (min-width: 768px) { .pa-others { grid-template-columns: 1fr 1fr; } }
 .pa-other {

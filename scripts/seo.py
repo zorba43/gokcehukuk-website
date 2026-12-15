@@ -72,7 +72,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, "**", "*.html"), recursive=True)):
     dm = re.search(r'<meta name="description" content="([^"]*)">', s)
     desc = html.unescape(dm.group(1)) if dm else ""
     image = PAGE_IMAGE.get(path) or first_content_image(s) or DEFAULT_IMAGE
-    kind = "article" if path.startswith("/basin/") else "website"
+    kind = "article" if path.startswith(("/basin/", "/guncel/")) else "website"
     anchor = dm.group(0) if dm else re.search(r"<title>.*?</title>", s, re.S).group(0)
     s = s.replace(anchor, anchor + "\n" + seo_block(path, title, desc, image, kind), 1)
     io.open(f, "w", encoding="utf-8", newline="").write(s)

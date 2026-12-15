@@ -10,6 +10,7 @@ const nextConfig = {
         { source: "/biz-kimiz", destination: "/biz-kimiz.html" },
         { source: "/hizmetler/:slug", destination: "/hizmetler/:slug.html" },
         { source: "/basin/:slug", destination: "/basin/:slug.html" },
+        { source: "/guncel/:slug", destination: "/guncel/:slug.html" },
       ],
     };
   },
