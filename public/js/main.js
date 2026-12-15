@@ -7,6 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initHeroSlider();
   initValueAccordion();
+  initScrollCue();
   initContactForm();
   initServiceCarousel();
   initPressCarousel();
@@ -475,5 +476,20 @@ function initContactForm() {
       modalSubmit.disabled = false;
       modalSubmit.textContent = 'Gönderimi Tamamla';
     }
+  });
+}
+
+/* Hero'daki "aşağı kaydır" oku: hero'dan sonraki ilk GÖRÜNÜR bölüme gider
+   (Basında Biz, haberler yüklenemezse gizli kalır; o zaman bir sonrakine geçer). */
+function initScrollCue() {
+  const cue = document.querySelector('.hero-scroll-cue');
+  const hero = document.getElementById('hero');
+  if (!cue || !hero) return;
+  cue.addEventListener('click', (e) => {
+    let next = hero.nextElementSibling;
+    while (next && (next.tagName !== 'SECTION' || next.hidden)) next = next.nextElementSibling;
+    if (!next) return;
+    e.preventDefault();
+    next.scrollIntoView({ behavior: 'smooth' });
   });
 }

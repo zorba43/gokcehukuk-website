@@ -1848,3 +1848,8 @@ a.press-card:hover { transform: translateY(-4px); box-shadow: 0 24px 40px -28px 
   .pa-figure { margin-bottom: 1.75rem; }
   .pa-back { margin-top: 2rem; }
 }
+
+/* Ana sayfa sonunda koyu bölümler art arda (Kazabildir → İletişim → Ofis → footer):
+   aralarına ince altın çizgi */
+#kazabildir + #iletisim,
+#iletisim + #ofis { border-top: 1px solid rgba(201,161,90,0.22); }

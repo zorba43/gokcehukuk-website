@@ -171,41 +171,12 @@
 
 
   <!-- Scroll cue -->
-  <a href="#intro" class="hero-scroll-cue" aria-label="Aşağı kaydır">
+  <a href="#basinda-biz" class="hero-scroll-cue" aria-label="Aşağı kaydır">
     <span class="hero-scroll-label">Aşağı Kaydırın</span>
     <svg class="hero-scroll-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
       <path d="M6 9l6 6 6-6"/>
     </svg>
   </a>
-</section>
-
-<!-- ============ INTRO + TRUST BADGES ============ -->
-<section id="intro" class="py-10 sm:py-14 lg:py-16 px-6 lg:px-10 bg-cream">
-  <div class="max-w-5xl mx-auto text-center">
-    <p class="eyebrow">Gökçe Hukuk Danışmanlık</p>
-    <h2 class="section-title max-w-3xl mx-auto">
-      Antalya'da köklü bilgiyi, <em>modern</em> ve şeffaf bir hukuk deneyimiyle buluşturuyoruz.
-    </h2>
-    <p class="mt-6 text-stone text-lg max-w-2xl mx-auto leading-relaxed">
-      Trafik kazasından ticari uyuşmazlıklara, aile hukukundan ceza davalarına kadar geniş bir yelpazede;
-      müvekkillerimizin yanında sadece bir avukat değil, güvenilir bir danışman olarak yer alıyoruz.
-    </p>
-
-    <div class="mt-7 sm:mt-10 grid grid-cols-3 gap-2 sm:gap-6">
-      <div class="trust-badge">
-        <span class="trust-number">10+</span>
-        <span class="trust-label">Yıllık Deneyim</span>
-      </div>
-      <div class="trust-badge">
-        <span class="trust-number">500+</span>
-        <span class="trust-label">Sonuçlanan Dosya</span>
-      </div>
-      <div class="trust-badge">
-        <span class="trust-number">Antalya</span>
-        <span class="trust-label">Merkezli Hizmet</span>
-      </div>
-    </div>
-  </div>
 </section>
 
 <!-- ============ BASINDA BİZ ============ -->
@@ -224,112 +195,6 @@
         <button type="button" class="press-arrow press-prev" aria-label="Önceki haber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
         <div class="press-pagination"></div>
         <button type="button" class="press-arrow press-next" aria-label="Sonraki haber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ İLETİŞİM / SORUNUZU BİLDİRİN ============ -->
-<section id="iletisim" class="cta-strip">
-  <div class="max-w-[1100px] mx-auto grid md:grid-cols-2 gap-8 lg:gap-16 items-start">
-
-    <div class="text-left">
-      <h2 class="cta-strip-title">
-        Sorununuzu <em>bildirin</em>, ön inceleme yapıp size 24 saat içerisinde dönüş sağlayalım.
-      </h2>
-      <p class="cta-strip-desc">
-        Artık kilometrelerce öteden büroya gelmenize gerek yok. Günümüzün dijital çağında her şeyi
-        dijital ortamlarda yürütüyor, size en kısa sürede dönüş sağlıyoruz. Ön inceleme için herhangi
-        bir ücret talep etmiyoruz.
-      </p>
-      <div class="cta-actions">
-        <a href="tel:+905334275573" class="hero-cta hero-cta--outline">Hemen Arayın</a>
-        <a href="mailto:gokcehukuk07@gmail.com" class="hero-cta hero-cta--outline">E-posta Gönderin</a>
-      </div>
-    </div>
-
-    <form id="contact-form" class="contact-card text-left" novalidate>
-      <textarea id="contact-message" class="contact-textarea" placeholder="Hukuki sorununuzu kısaca anlatın..." rows="5"></textarea>
-
-      <div id="file-drop" class="file-drop-zone">
-        <input type="file" id="file-input" multiple accept="image/*,.pdf,.doc,.docx" aria-label="Dosya ekle" class="file-input-visually-hidden">
-        <p>Dosya eklemek için tıklayın veya sürükleyin</p>
-        <p class="file-drop-hint">Fotoğraf, PDF veya Word · en fazla 5 dosya</p>
-      </div>
-      <div id="file-list" class="file-list"></div>
-
-      <button type="submit" class="hero-cta contact-submit-btn">Gönder</button>
-      <p class="kvkk-note">
-        Paylaştığınız kişisel veriler, 6698 sayılı Kişisel Verilerin Korunması Kanunu
-        (<a href="#" class="kvkk-link">KVKK</a>) kapsamında gizlilik ilkeleriyle işlenmekte ve
-        yalnızca ön inceleme amacıyla kullanılmaktadır.
-      </p>
-    </form>
-
-  </div>
-</section>
-
-<!-- ============ İLETİŞİM BİLGİSİ MODAL ============ -->
-<div id="contact-modal-overlay" class="contact-modal-overlay hidden">
-  <div class="contact-modal">
-    <button type="button" id="contact-modal-close" class="contact-modal-close" aria-label="Kapat">&times;</button>
-    <p class="eyebrow">Son Adım</p>
-    <h3 class="font-serif text-xl text-olive-dark">İletişim Bilgileriniz</h3>
-    <p class="mt-2 text-sm text-stone">Talebinizi iletebilmemiz için lütfen bilgilerinizi paylaşın.</p>
-
-    <div class="contact-field">
-      <label for="contact-name">Ad Soyad *</label>
-      <input type="text" id="contact-name" autocomplete="name">
-      <span class="contact-error" id="error-name">Bu alan zorunludur.</span>
-    </div>
-    <div class="contact-field">
-      <label for="contact-phone">Telefon *</label>
-      <input type="tel" id="contact-phone" autocomplete="tel">
-      <span class="contact-error" id="error-phone">Bu alan zorunludur.</span>
-    </div>
-    <div class="contact-field">
-      <label for="contact-email">E-posta *</label>
-      <input type="email" id="contact-email" autocomplete="email">
-      <span class="contact-error" id="error-email">Bu alan zorunludur.</span>
-    </div>
-
-    <p id="contact-modal-status" class="contact-modal-status hidden"></p>
-
-    <button type="button" id="contact-modal-submit" class="hero-cta w-full justify-center mt-4">Gönderimi Tamamla</button>
-  </div>
-</div>
-
-<!-- ============ EKİBİMİZ ============ -->
-<section id="ekibimiz" class="py-10 sm:py-14 lg:py-16 px-6 lg:px-10 bg-white">
-  <div class="max-w-7xl mx-auto">
-    <div class="text-center max-w-2xl mx-auto mb-8 lg:mb-10">
-      <p class="eyebrow">Kadromuz</p>
-      <h2 class="section-title">Ekibimizle Tanışın</h2>
-      <p class="mt-4 text-stone leading-relaxed">
-        Alanında uzman avukat ve danışmanlardan oluşan ekibimiz, her dosyaya özenle yaklaşır.
-      </p>
-    </div>
-
-    <div class="team-grid grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-6 sm:gap-8 max-w-5xl mx-auto justify-center">
-      <div class="team-card">
-        <div class="team-photo"><img src="assets/a1.jpg?v=3" alt="Av. Gökhan Gökçe" loading="lazy" decoding="async"></div>
-        <h3 class="team-name">Av. Gökhan Gökçe</h3>
-        <p class="team-title">Kurucu Ortak<span class="team-title-sub">Kaza Hukuku, Gayrimenkul Hukuku ve Ceza Hukuku</span></p>
-      </div>
-      <div class="team-card">
-        <div class="team-photo"><img src="assets/aa.jpg?v=3" alt="Av. Meryem Gökçe" loading="lazy" decoding="async"></div>
-        <h3 class="team-name">Av. Meryem Gökçe</h3>
-        <p class="team-title">Kıdemli Ortak Avukat<span class="team-title-sub">İş, Aile ve Ticari Hukuk</span></p>
-      </div>
-      <div class="team-card">
-        <div class="team-photo"><img src="assets/fevzi-kursunlu.jpg?v=3" alt="Av. Fevzi Kurşunlu" loading="lazy" decoding="async"></div>
-        <h3 class="team-name">Av. Fevzi Kurşunlu</h3>
-        <p class="team-title">İş Birlikçi Avukat<span class="team-title-sub">Aktüerya, Araç Değerleme Bilirkişisi</span></p>
-      </div>
-      <div class="team-card">
-        <div class="team-photo"><img src="assets/hasan-bicki.jpg?v=3" alt="Hasan Bıçkı" loading="lazy" decoding="async"></div>
-        <h3 class="team-name">Hasan Bıçkı</h3>
-        <p class="team-title">Araştırmacı Hukukçu</p>
       </div>
     </div>
   </div>
@@ -450,80 +315,66 @@
   </div>
 </section>
 
-<!-- ============ DEĞER ÖNERMELERİ ============ -->
-<section class="py-10 sm:py-14 lg:py-16 px-6 lg:px-10 bg-white">
-  <div class="max-w-6xl mx-auto">
-    <div class="text-center max-w-2xl mx-auto mb-8 lg:mb-10">
-      <p class="eyebrow">Yaklaşımımız</p>
-      <h2 class="section-title">Bizi Farklı Kılan Değerler</h2>
-    </div>
+<!-- ============ INTRO + TRUST BADGES ============ -->
+<section id="intro" class="py-10 sm:py-14 lg:py-16 px-6 lg:px-10 bg-cream">
+  <div class="max-w-5xl mx-auto text-center">
+    <p class="eyebrow">Gökçe Hukuk Danışmanlık</p>
+    <h2 class="section-title max-w-3xl mx-auto">
+      Antalya'da köklü bilgiyi, <em>modern</em> ve şeffaf bir hukuk deneyimiyle buluşturuyoruz.
+    </h2>
+    <p class="mt-6 text-stone text-lg max-w-2xl mx-auto leading-relaxed">
+      Trafik kazasından ticari uyuşmazlıklara, aile hukukundan ceza davalarına kadar geniş bir yelpazede;
+      müvekkillerimizin yanında sadece bir avukat değil, güvenilir bir danışman olarak yer alıyoruz.
+    </p>
 
-    <div id="value-accordion" class="max-w-3xl mx-auto divide-y divide-olive/10 border-t border-b border-olive/10">
-      <div class="value-item active" data-index="0">
-        <button class="value-header">
-          <span>Deneyim</span>
-          <span class="value-icon">+</span>
-        </button>
-        <div class="value-body">
-          <p>10 yılı aşkın süredir edindiğimiz saha tecrübesiyle, her dosyaya öngörülü ve stratejik yaklaşıyoruz.</p>
-        </div>
+    <div class="mt-7 sm:mt-10 grid grid-cols-3 gap-2 sm:gap-6">
+      <div class="trust-badge">
+        <span class="trust-number">10+</span>
+        <span class="trust-label">Yıllık Deneyim</span>
       </div>
-      <div class="value-item" data-index="1">
-        <button class="value-header">
-          <span>Müvekkil Odaklılık</span>
-          <span class="value-icon">+</span>
-        </button>
-        <div class="value-body">
-          <p>Her müvekkilimizin hikayesini dinler, çözümü sadece hukuki değil insani boyutuyla da ele alırız.</p>
-        </div>
+      <div class="trust-badge">
+        <span class="trust-number">500+</span>
+        <span class="trust-label">Sonuçlanan Dosya</span>
       </div>
-      <div class="value-item" data-index="2">
-        <button class="value-header">
-          <span>Şeffaf Ücretlendirme</span>
-          <span class="value-icon">+</span>
-        </button>
-        <div class="value-body">
-          <p>Süreç başlamadan önce net bir ücret ve kapsam anlayışı sunarak sürpriz maliyetlerin önüne geçeriz.</p>
-        </div>
-      </div>
-      <div class="value-item" data-index="3">
-        <button class="value-header">
-          <span>İşbirlikçi Yaklaşım</span>
-          <span class="value-icon">+</span>
-        </button>
-        <div class="value-body">
-          <p>Müvekkillerimizi sürecin her adımında bilgilendirir, kararları birlikte şekillendiririz.</p>
-        </div>
-      </div>
-      <div class="value-item" data-index="4">
-        <button class="value-header">
-          <span>Kazabildir İnovasyonu</span>
-          <span class="value-icon">+</span>
-        </button>
-        <div class="value-body">
-          <p>Geliştirdiğimiz Kazabildir uygulamasıyla, kaza anından itibaren dijital ve hızlı bir destek sunuyoruz.</p>
-        </div>
+      <div class="trust-badge">
+        <span class="trust-number">Antalya</span>
+        <span class="trust-label">Merkezli Hizmet</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ KAZABİLDİR TANITIM ŞERİDİ ============ -->
-<section id="kazabildir" class="py-10 sm:py-14 lg:py-16 px-6 lg:px-10 bg-olive-dark text-cream relative overflow-hidden">
-  <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-14 items-center relative z-10">
-    <div>
-      <p class="eyebrow eyebrow--light">Kazabildir</p>
-      <h2 class="section-title section-title--light">Teknoloji, <em>adaleti</em> hızlandırır.</h2>
-      <p class="mt-6 text-cream/75 leading-relaxed">
-        Trafik kazası sonrası ilk dakikalar en kritik zamandır. Kazabildir uygulaması ile kaza anında
-        dosyanız otomatik olarak açılır, hukuki süreç gecikmeden başlar. Geleneksel hukuk danışmanlığını
-        dijital çağın hızıyla birleştiriyoruz.
+<!-- ============ EKİBİMİZ ============ -->
+<section id="ekibimiz" class="py-10 sm:py-14 lg:py-16 px-6 lg:px-10 bg-white">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-8 lg:mb-10">
+      <p class="eyebrow">Kadromuz</p>
+      <h2 class="section-title">Ekibimizle Tanışın</h2>
+      <p class="mt-4 text-stone leading-relaxed">
+        Alanında uzman avukat ve danışmanlardan oluşan ekibimiz, her dosyaya özenle yaklaşır.
       </p>
-      <a href="/kazabildir" class="hero-cta mt-8 inline-flex">Kazabildir'i Kullanın →</a>
     </div>
-    <div class="relative">
-      <div class="kazabildir-mock">
-        <img src="assets/kazabildir-ekran.jpg" alt="Kazabildir uygulaması ekran görüntüsü" class="kazabildir-mock-screen" loading="lazy" decoding="async">
+
+    <div class="team-grid grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-6 sm:gap-8 max-w-5xl mx-auto justify-center">
+      <div class="team-card">
+        <div class="team-photo"><img src="assets/a1.jpg?v=3" alt="Av. Gökhan Gökçe" loading="lazy" decoding="async"></div>
+        <h3 class="team-name">Av. Gökhan Gökçe</h3>
+        <p class="team-title">Kurucu Ortak<span class="team-title-sub">Kaza Hukuku, Gayrimenkul Hukuku ve Ceza Hukuku</span></p>
+      </div>
+      <div class="team-card">
+        <div class="team-photo"><img src="assets/aa.jpg?v=3" alt="Av. Meryem Gökçe" loading="lazy" decoding="async"></div>
+        <h3 class="team-name">Av. Meryem Gökçe</h3>
+        <p class="team-title">Kıdemli Ortak Avukat<span class="team-title-sub">İş, Aile ve Ticari Hukuk</span></p>
+      </div>
+      <div class="team-card">
+        <div class="team-photo"><img src="assets/fevzi-kursunlu.jpg?v=3" alt="Av. Fevzi Kurşunlu" loading="lazy" decoding="async"></div>
+        <h3 class="team-name">Av. Fevzi Kurşunlu</h3>
+        <p class="team-title">İş Birlikçi Avukat<span class="team-title-sub">Aktüerya, Araç Değerleme Bilirkişisi</span></p>
+      </div>
+      <div class="team-card">
+        <div class="team-photo"><img src="assets/hasan-bicki.jpg?v=3" alt="Hasan Bıçkı" loading="lazy" decoding="async"></div>
+        <h3 class="team-name">Hasan Bıçkı</h3>
+        <p class="team-title">Araştırmacı Hukukçu</p>
       </div>
     </div>
   </div>
@@ -560,6 +411,67 @@
   </div>
 </section>
 
+<!-- ============ KAZABİLDİR TANITIM ŞERİDİ ============ -->
+<section id="kazabildir" class="py-10 sm:py-14 lg:py-16 px-6 lg:px-10 bg-olive-dark text-cream relative overflow-hidden">
+  <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-14 items-center relative z-10">
+    <div>
+      <p class="eyebrow eyebrow--light">Kazabildir</p>
+      <h2 class="section-title section-title--light">Teknoloji, <em>adaleti</em> hızlandırır.</h2>
+      <p class="mt-6 text-cream/75 leading-relaxed">
+        Trafik kazası sonrası ilk dakikalar en kritik zamandır. Kazabildir uygulaması ile kaza anında
+        dosyanız otomatik olarak açılır, hukuki süreç gecikmeden başlar. Geleneksel hukuk danışmanlığını
+        dijital çağın hızıyla birleştiriyoruz.
+      </p>
+      <a href="/kazabildir" class="hero-cta mt-8 inline-flex">Kazabildir'i Kullanın →</a>
+    </div>
+    <div class="relative">
+      <div class="kazabildir-mock">
+        <img src="assets/kazabildir-ekran.jpg" alt="Kazabildir uygulaması ekran görüntüsü" class="kazabildir-mock-screen" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ İLETİŞİM / SORUNUZU BİLDİRİN ============ -->
+<section id="iletisim" class="cta-strip">
+  <div class="max-w-[1100px] mx-auto grid md:grid-cols-2 gap-8 lg:gap-16 items-start">
+
+    <div class="text-left">
+      <h2 class="cta-strip-title">
+        Sorununuzu <em>bildirin</em>, ön inceleme yapıp size 24 saat içerisinde dönüş sağlayalım.
+      </h2>
+      <p class="cta-strip-desc">
+        Artık kilometrelerce öteden büroya gelmenize gerek yok. Günümüzün dijital çağında her şeyi
+        dijital ortamlarda yürütüyor, size en kısa sürede dönüş sağlıyoruz. Ön inceleme için herhangi
+        bir ücret talep etmiyoruz.
+      </p>
+      <div class="cta-actions">
+        <a href="tel:+905334275573" class="hero-cta hero-cta--outline">Hemen Arayın</a>
+        <a href="mailto:gokcehukuk07@gmail.com" class="hero-cta hero-cta--outline">E-posta Gönderin</a>
+      </div>
+    </div>
+
+    <form id="contact-form" class="contact-card text-left" novalidate>
+      <textarea id="contact-message" class="contact-textarea" placeholder="Hukuki sorununuzu kısaca anlatın..." rows="5"></textarea>
+
+      <div id="file-drop" class="file-drop-zone">
+        <input type="file" id="file-input" multiple accept="image/*,.pdf,.doc,.docx" aria-label="Dosya ekle" class="file-input-visually-hidden">
+        <p>Dosya eklemek için tıklayın veya sürükleyin</p>
+        <p class="file-drop-hint">Fotoğraf, PDF veya Word · en fazla 5 dosya</p>
+      </div>
+      <div id="file-list" class="file-list"></div>
+
+      <button type="submit" class="hero-cta contact-submit-btn">Gönder</button>
+      <p class="kvkk-note">
+        Paylaştığınız kişisel veriler, 6698 sayılı Kişisel Verilerin Korunması Kanunu
+        (<a href="#" class="kvkk-link">KVKK</a>) kapsamında gizlilik ilkeleriyle işlenmekte ve
+        yalnızca ön inceleme amacıyla kullanılmaktadır.
+      </p>
+    </form>
+
+  </div>
+</section>
+
 <!-- ============ OFİSİMİZ / HARİTA ============ -->
 <section id="ofis" class="office-section py-10 sm:py-14 lg:py-16 px-6 lg:px-10">
   <div class="max-w-6xl mx-auto grid lg:grid-cols-[2fr_3fr] gap-8 lg:gap-14 items-stretch">
@@ -582,6 +494,36 @@
     </div>
   </div>
 </section>
+
+<!-- ============ İLETİŞİM BİLGİSİ MODAL ============ -->
+<div id="contact-modal-overlay" class="contact-modal-overlay hidden">
+  <div class="contact-modal">
+    <button type="button" id="contact-modal-close" class="contact-modal-close" aria-label="Kapat">&times;</button>
+    <p class="eyebrow">Son Adım</p>
+    <h3 class="font-serif text-xl text-olive-dark">İletişim Bilgileriniz</h3>
+    <p class="mt-2 text-sm text-stone">Talebinizi iletebilmemiz için lütfen bilgilerinizi paylaşın.</p>
+
+    <div class="contact-field">
+      <label for="contact-name">Ad Soyad *</label>
+      <input type="text" id="contact-name" autocomplete="name">
+      <span class="contact-error" id="error-name">Bu alan zorunludur.</span>
+    </div>
+    <div class="contact-field">
+      <label for="contact-phone">Telefon *</label>
+      <input type="tel" id="contact-phone" autocomplete="tel">
+      <span class="contact-error" id="error-phone">Bu alan zorunludur.</span>
+    </div>
+    <div class="contact-field">
+      <label for="contact-email">E-posta *</label>
+      <input type="email" id="contact-email" autocomplete="email">
+      <span class="contact-error" id="error-email">Bu alan zorunludur.</span>
+    </div>
+
+    <p id="contact-modal-status" class="contact-modal-status hidden"></p>
+
+    <button type="button" id="contact-modal-submit" class="hero-cta w-full justify-center mt-4">Gönderimi Tamamla</button>
+  </div>
+</div>
 
 <!-- ============ FOOTER ============ -->
 <footer class="bg-olive-dark text-cream/80 pt-10 lg:pt-12 pb-8 px-6 lg:px-10">
